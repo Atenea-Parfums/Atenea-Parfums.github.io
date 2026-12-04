@@ -374,8 +374,8 @@ function marmol(cv, w, h, seed){
 function pintarMesa(){ const c = $('#mesa'), b = c.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2); if (!b.width) return; marmol(c, Math.min(3600, b.width*dpr | 0), Math.min(1600, b.height*dpr | 0), 7); }
 
 /* ——— Bruma del perfume (canvas): sale de la boquilla y crece al bajar ——— */
-// Dónde está la boquilla del frasco en la foto (0 a 1) y hacia dónde sale el rocío (grados)
-const BOQUILLA = { x: 0.463, y: 0.66, ang: -30 };
+// Dónde está la boquilla del frasco en la foto (0 a 1), hacia dónde sale el rocío (grados) y dónde cae (su cuello)
+const BOQUILLA = { x: 0.463, y: 0.66, ang: -104, cuello: { x: 0.44, y: 0.47 } };
 function bruma(){
   const c = $('#humo'), x = c.getContext('2d'), foto = $('#foto');
   let w, h, k, vivo = true, meta = 0, e = 0, salen = 0;
@@ -384,26 +384,28 @@ function bruma(){
   const medir = () => { const dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; k = Math.min(w, h) / 900; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
   medir(); addEventListener('resize', medir);
   // la foto va en "cover": calculamos dónde cae la boquilla en la pantalla
-  const boca = () => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
-    return { x: (w - iw*S) * fx + BOQUILLA.x*iw*S, y: (h - ih*S) / 2 + BOQUILLA.y*ih*S }; };
+  const punto = (px, py) => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
+    return { x: (w - iw*S) * fx + px*iw*S, y: (h - ih*S) / 2 + py*ih*S, S }; };
+  const boca = () => punto(BOQUILLA.x, BOQUILLA.y), cuello = () => punto(BOQUILLA.cuello.x, BOQUILLA.cuello.y);
   const tope = celu() ? 150 : 280, parts = [];
-  const soltar = () => { const b = boca(), abre = 0.3 + e*2.4, a = BOQUILLA.ang*Math.PI/180 + (Math.random() - 0.5)*abre, v = (1.6 + Math.random()*2.6) * (1 + e*4) * k * 1.4;
+  const soltar = () => { const b = boca(), abre = 0.35 + e*2.6, a = BOQUILLA.ang*Math.PI/180 + (Math.random() - 0.5)*abre, v = (3.5 + Math.random()*3) * (1 + e*1.5) * b.S * 1.6;
     parts.push({ x: b.x, y: b.y, vx: Math.cos(a)*v, vy: Math.sin(a)*v, r: (6 + Math.random()*10)*k, vida: 1, baja: 1/(110 + Math.random()*120) }); };
   const paso = () => {
     if (vivo) {
       e += (meta - e) * 0.08;
       x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1; x.clearRect(0, 0, w, h);
       // velo carmesí que se abre desde la boquilla hasta cubrir la pantalla
-      if (e > 0.01) { const b = boca(), R = Math.hypot(w, h) * (0.15 + e*1.4), g = x.createRadialGradient(b.x, b.y, 0, b.x, b.y, R);
+      if (e > 0.01) { const b = cuello(), R = Math.hypot(w, h) * (0.15 + e*1.4), g = x.createRadialGradient(b.x, b.y, 0, b.x, b.y, R);
         g.addColorStop(0, `rgba(150,16,46,${0.75*e})`); g.addColorStop(0.55, `rgba(70,6,20,${0.7*e})`); g.addColorStop(1, 'rgba(10,6,7,0)');
         x.fillStyle = g; x.fillRect(0, 0, w, h); }
-      salen += 0.6 + e*2.5;
+      const t = performance.now() / 1000, rafaga = (t % 2.6) < 0.35;   // pequeñas rociadas cada 2,6 s
+      salen += (rafaga ? 3 : 0.15) + e*2.5;
       while (salen >= 1) { salen--; if (parts.length < tope) soltar(); }
       x.globalCompositeOperation = 'screen';
       for (let i = parts.length - 1; i >= 0; i--) { const p = parts[i];
-        p.x += p.vx; p.y += p.vy; p.vx *= 0.985; p.vy = p.vy*0.985 - 0.03*k; p.r += (0.6 + e*4.5)*k; p.vida -= p.baja;
+        p.x += p.vx; p.y += p.vy; p.vx *= 0.955; p.vy = p.vy*0.955 - 0.025*k; p.r += (0.6 + e*4.5)*k; p.vida -= p.baja;
         if (p.vida <= 0) { parts.splice(i, 1); continue; }
-        x.globalAlpha = Math.min(1, p.vida*1.6) * (0.22 - e*0.1);
+        x.globalAlpha = Math.min(1, p.vida*1.6) * (0.22 - e*0.13);
         x.drawImage(sprite, p.x - p.r, p.y - p.r, p.r*2, p.r*2); }
     }
     requestAnimationFrame(paso);
