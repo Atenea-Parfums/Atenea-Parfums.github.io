@@ -17,212 +17,263 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231c2116'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' text-anchor='middle' fill='%23c9a45c'%3EA%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Atenea Parfums","url":"https://atenea-parfums.github.io/","description":"Venta de perfumes Yanbal en Perú con pedidos por WhatsApp.","image":"https://atenea-parfums.github.io/img/ccori.webp","address":{"@type":"PostalAddress","addressCountry":"PE"}}</script>
+<meta name="theme-color" content="#f2ebdf">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: casa de perfumes, nocturna y sabia; pocas palabras, mucho aire.
-   IDEA: el templo de Atenea de noche: cada perfume es una ofrenda sobre mármol, bajo un haz de luz dorada.
-   PICTURE: escena de gradas de mármol con nueve frascos reales y su reflejo; luego cada producto en su nicho en arco.
-   COLOUR and TYPE: olivo noche #1c2116 dominante, mármol #ece6da de apoyo, oro mate #c9a45c como acento. Marcellus (letra de inscripción romana) + Jost.
-   LAYOUT: escena centrada a todo el ancho, colección en vitrinas de arco, pedido en un panel lateral. */
-:root{color-scheme:light dark;--bg:light-dark(#efe9de,#14170f);--ink:light-dark(#1c2116,#ece6da);--soft:light-dark(#5b5f4d,#b3ad9e);--panel:light-dark(#f8f4ec,#1d2217);--line:light-dark(#d6ccb8,#353b2b);--olivo:#1c2116;--marmol:#ece6da;--oro:#c9a45c;--oro2:light-dark(#8a6a2c,#d8b874)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: casa de perfumes cálida y serena; pocas palabras, mucho aire.
+   IDEA: un estudio de perfumista a la luz de la tarde: madera oscura, un rayo de sol, frascos sobre papel crema.
+   COLOUR and TYPE: crema #f2ebdf de fondo, café #2b1c14 y madera, ciruela #4a2632 para las familias, arena #e2cfb3 y ámbar como acento. Cormorant Garamond + Jost.
+   LAYOUT: barra clara con el logo al centro, portada oscura con frasco y luz, colección en cuadrícula limpia, franjas de color por sección. */
+:root{color-scheme:light;--bg:#f2ebdf;--ink:#2a1f19;--soft:#6e6157;--panel:#faf6ef;--line:#dccfbd;--olivo:#2b1c14;--marmol:#f2ebdf;--oro:#c79a62;--oro2:#8f5f2c;--arena:#e2cfb3;--ciruela:#4a2632;--cafe:#1c1410;--serif:"Cormorant Garamond",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--oro);outline-offset:3px}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.eti{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro2);margin-bottom:12px}
+.tit{font-size:clamp(30px,4vw,46px);text-transform:uppercase;letter-spacing:.08em;text-align:center}
+.btn{min-height:46px;padding:0 24px;border:0;border-radius:2px;background:var(--arena);color:var(--ink);font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:background .2s}
+.btn:hover{background:#d6bf9e}
+.madera{background-color:#2e1d13;background-image:linear-gradient(105deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%,rgba(0,0,0,.4)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='1000' preserveAspectRatio='none'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0018 0.05' numOctaves='4' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.29 0 0 0 0 0.17 0.9 0 0 0 -0.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");background-size:auto,cover;background-position:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);color:var(--marmol);transition:background .3s}
-.top.solid{background:rgba(20,23,15,.92);backdrop-filter:blur(8px)}
-.logo{font-family:Marcellus,serif;font-size:20px;letter-spacing:.32em;text-decoration:none;display:flex;flex-direction:column;line-height:1}
-.logo small{font-family:Jost,sans-serif;font-size:10px;letter-spacing:.5em;color:var(--oro);margin-top:5px}
-.top nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}.top nav a{text-decoration:none;font-size:15px;opacity:.85}.top nav a:hover{opacity:1;color:var(--oro)}
-.bolsa{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(201,164,92,.6);background:none;color:var(--marmol);display:flex;align-items:center;gap:8px}
-.bolsa b{background:var(--oro);color:#1c2116;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px}
-@media(max-width:720px){.top nav{display:none}.logo{font-size:16px}}
+.top{position:fixed;inset:0 0 auto;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;height:64px;padding:0 max(5vw,16px);background:rgba(242,235,223,.96);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.solid{border-color:var(--line)}
+.top nav{display:flex;gap:26px}.top nav.der{justify-content:flex-end;align-items:center}
+.top nav a{text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase}.top nav a:hover{color:var(--oro2)}
+.logo{font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:.2em;text-decoration:none;text-transform:uppercase;white-space:nowrap}
+.logo small{font-size:.8em}
+.bolsa{min-height:44px;padding:0 4px 0 10px;border:0;background:none;display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.bolsa svg{width:20px;height:20px}
+.bolsa b{background:var(--ink);color:var(--bg);border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center;font-size:11px;letter-spacing:0;font-weight:500}
+@media(max-width:760px){.top nav.izq a,.top nav.der a{display:none}.top{grid-template-columns:44px 1fr auto}.logo{font-size:19px;letter-spacing:.14em;text-align:center}.bolsa span{display:none}}
 
-.hero{background:radial-gradient(60% 70% at 50% 18%,#3a4228 0%,#1c2116 55%,#11140c 100%);color:var(--marmol);padding:110px max(4vw,12px) 0;text-align:center;overflow:hidden;position:relative}
-.hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:.04em}
-.hero p{max-width:560px;margin:14px auto 0;color:#cfc8b6;font-size:17px}
-.campana{display:inline-block;margin-bottom:18px;color:var(--oro);font-size:15px;border:1px solid rgba(201,164,92,.45);border-radius:99px;padding:5px 16px}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-.btn{min-height:48px;padding:0 26px;border-radius:99px;border:0;background:var(--oro);color:#1c2116;font-weight:600;display:inline-flex;align-items:center;text-decoration:none;font-size:16px}
-.btn.lin{background:none;border:1px solid rgba(236,230,218,.5);color:var(--marmol);font-weight:500}
-.escena{position:relative;width:min(1180px,100%);margin:26px auto 0;aspect-ratio:16/7.4}
-.haz{position:absolute;left:50%;top:-30%;width:46%;height:120%;transform:translateX(-50%);background:linear-gradient(180deg,rgba(236,206,140,.38),rgba(236,206,140,0) 80%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);filter:blur(6px);animation:respira 7s ease-in-out infinite}
-@keyframes respira{50%{opacity:.6}}
-.grada{position:absolute;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#f2ede3 0%,#d9d1c2 18%,#bdb3a1 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 30px 40px -20px rgba(0,0,0,.6)}
-.grada::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(120,110,95,.07) 0 2px,transparent 2px 40px)}
-.g1{bottom:0;width:100%;height:15%}.g2{bottom:15%;width:72%;height:8%}.g3{bottom:23%;width:22%;height:14%}
-.f{position:absolute;transform:translateX(-50%);-webkit-box-reflect:below 0 linear-gradient(transparent 72%,rgba(255,255,255,.22));filter:drop-shadow(0 14px 14px rgba(0,0,0,.45));transition:transform .5s}
+.hero{position:relative;overflow:hidden;color:#f3e7d6;padding:64px max(5vw,16px) 0}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;min-height:min(78vh,660px);padding-bottom:110px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:500;line-height:1.02}
+.hero p{max-width:440px;margin:18px 0 28px;color:#dccab3;font-size:17px}
+.hero .eti{color:#d9b27c}
+.luz{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(28% 40% at 70% 52%,rgba(255,180,95,.42),transparent 70%),linear-gradient(118deg,transparent 34%,rgba(255,206,140,.16) 44%,rgba(255,220,160,.3) 50%,rgba(255,206,140,.12) 56%,transparent 64%);mix-blend-mode:screen;animation:luz 9s ease-in-out infinite}
+@keyframes luz{50%{opacity:.75}}
+.hero-frasco{position:relative;justify-self:center;height:clamp(280px,40vw,430px);display:block;text-decoration:none}
+.hero-frasco img{position:relative;z-index:2;height:100%;width:auto;display:block;filter:drop-shadow(0 18px 18px rgba(0,0,0,.45)) saturate(1.05)}
+.hero-frasco .proy{position:absolute;left:0;bottom:0;z-index:1;filter:brightness(0) blur(7px);opacity:.55;transform-origin:50% 100%;transform:translateX(34%) skewX(-52deg) scaleY(.42)}
+.hero-frasco:hover img:not(.proy){transform:translateY(-4px)}.hero-frasco img{transition:transform .5s}
+.repisa-w{position:relative;z-index:3;margin:-96px auto 0;width:min(1080px,calc(100% - 32px))}
+.repisa{position:relative;height:250px;display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,1.6vw,22px);padding:0 28px 34px;box-shadow:0 30px 50px -30px rgba(40,20,10,.7)}
+.repisa::after{content:"LA OFRENDA DE NAVIDAD";position:absolute;left:0;right:0;bottom:0;height:34px;display:grid;place-items:center;font:600 12px/1 var(--serif);letter-spacing:.42em;color:rgba(255,230,200,.45);background:linear-gradient(180deg,rgba(255,220,180,.16),rgba(0,0,0,.25));border-top:1px solid rgba(255,220,180,.25);text-shadow:0 -1px 0 rgba(0,0,0,.5)}
+.f{position:relative;height:100%;display:flex;align-items:flex-end;flex:0 0 auto;filter:drop-shadow(0 10px 8px rgba(0,0,0,.5));transition:transform .4s}
 .f img{height:100%;width:auto;display:block}
-.f:hover{transform:translateX(-50%) translateY(-6px)}
-.rotulo{position:absolute;left:50%;bottom:3.5%;transform:translateX(-50%);font-family:Marcellus,serif;color:#5a5240;font-size:clamp(11px,1.3vw,16px);letter-spacing:.3em;white-space:nowrap;z-index:5}
-@media(max-width:600px){.escena{aspect-ratio:4/3.1;width:150%;margin-left:-25%}.hero p{font-size:16px}}
+.f:hover{transform:translateY(-6px)}
+@media(max-width:760px){.hero-in{grid-template-columns:1fr;text-align:center;padding:36px 0 110px;gap:28px;min-height:0}.hero p{margin:14px auto 24px}.hero-frasco{height:300px}
+.luz{background:radial-gradient(60% 30% at 50% 72%,rgba(255,180,95,.42),transparent 70%),linear-gradient(118deg,transparent 30%,rgba(255,220,160,.26) 50%,transparent 66%)}
+.repisa-w{width:100%;margin-top:-80px;overflow-x:auto;scrollbar-width:none;padding:0 16px}.repisa{width:max-content;height:180px;padding:0 22px 30px;gap:14px;margin:0 auto}.repisa::after{height:30px;font-size:10px}}
 </style>
 <header class="top" id="top">
-  <a class="logo" href="#inicio">ATENEA<small>PARFUMS</small></a>
-  <nav aria-label="Secciones"><a href="#coleccion">Colección</a><a href="#ella">Para ella</a><a href="#el">Para él</a><a href="#pedir">Cómo pedir</a></nav>
-  <button class="bolsa" id="abrir" aria-label="Ver mi pedido">Mi pedido <b id="cuenta">0</b></button>
+  <nav class="izq" aria-label="Secciones"><a href="#coleccion">Colección</a><a href="#familias">Familias</a></nav>
+  <a class="logo" href="#inicio">Atenea <small>Parfums</small></a>
+  <nav class="der" aria-label="Pedido"><a href="#pedir">Cómo pedir</a><button class="bolsa" id="abrir" aria-label="Ver mi pedido"><span>Pedido</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="cuenta">0</b></button></nav>
 </header>
 
-<section class="hero" id="inicio">
-  <span class="campana">Campaña 13: del 5 al 30 de diciembre</span>
-  <h1>Atenea Parfums</h1>
-  <p>Los perfumes Yanbal más deseados de la temporada, con descuentos de hasta 55 %. Elige el tuyo y te lo llevamos.</p>
-  <div class="cta"><a class="btn" href="#coleccion">Ver la colección</a><a class="btn lin" href="#pedir">Cómo pedir</a></div>
-  <div class="escena" id="escena" aria-label="Frascos de Gaïa Eternal, Temptation Mystic, Ccori, Ohm, Solo Elixir, Ícono, Cielo en Rosa, Di que Sí y Zentro Privé sobre gradas de mármol">
-    <div class="haz"></div>
-    <div class="grada g1"></div><div class="grada g2"></div><div class="grada g3"></div>
-    <span class="rotulo">LA OFRENDA DE NAVIDAD</span>
+<section class="hero madera" id="inicio">
+  <div class="luz"></div>
+  <div class="hero-in wrap">
+    <div><span class="eti">Campaña 13 · del 5 al 30 de diciembre</span>
+      <h1>Lo que sientes,<br>hecho aroma.</h1>
+      <p>Los perfumes Yanbal más deseados de la temporada, con descuentos de hasta 55 %. Elige el tuyo y te lo llevamos.</p>
+      <a class="btn" href="#coleccion">Ver la colección</a></div>
+    <a class="hero-frasco" href="#perfume-ccori" aria-label="Ver Ccori"><img class="proy" src="img/ccori.webp" alt=""><img src="img/ccori.webp" alt="Frasco de Ccori Parfum"></a>
   </div>
 </section>
+<div class="repisa-w"><div class="repisa madera" id="escena" aria-label="Repisa con frascos de Ícono, Gaïa Eternal, Temptation Mystic, Cielo en Rosa, Ccori Rubí, Di que Sí, Ohm, Solo Elixir y Zentro Privé"></div></div>
 <style>
-.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:28px}
-.intro h2{font-size:clamp(32px,4.4vw,52px)}.intro p{color:var(--soft);margin:0;max-width:520px}
-.filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px}
-.chip{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:none}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.buscar{margin-left:auto;min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 18px;font:16px Jost,sans-serif;width:min(260px,100%)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 26px}
-.p{display:flex;flex-direction:column}
-.nicho{position:relative;aspect-ratio:4/5;border-radius:999px 999px 6px 6px;background:radial-gradient(80% 60% at 50% 30%,#3b4329,#1c2116 70%);display:flex;align-items:flex-end;justify-content:center;padding:14% 12% 0;overflow:hidden}
-.nicho::after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:13%;background:linear-gradient(180deg,#ece6da,#bdb3a1);border-radius:3px 3px 0 0}
-.nicho img{position:relative;z-index:1;max-height:88%;max-width:100%;object-fit:contain;margin-bottom:12%;filter:drop-shadow(0 12px 10px rgba(0,0,0,.5))}
-.nicho.foto{padding:0;align-items:stretch}.nicho.foto img{max-height:none;width:100%;height:100%;object-fit:cover;margin:0}.nicho.foto::after{display:none}
-.oferta{position:absolute;z-index:2;bottom:3%;left:50%;transform:translateX(-50%);background:var(--oro);color:#1c2116;font-size:13px;font-weight:600;padding:3px 12px;border-radius:99px;white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis}
-.p h3{font-size:24px;margin:16px 0 2px}
-.fam{color:var(--oro2);font-size:14px}
-.notas{color:var(--soft);font-size:15px;margin:6px 0 12px}
-.precio{display:flex;align-items:baseline;gap:10px;margin-top:auto;white-space:nowrap}.precio b{font-size:22px;font-weight:600}.precio s{color:var(--soft);font-size:15px}
-.agregar{margin-top:12px;min-height:44px;border-radius:99px;border:1px solid var(--ink);background:none;font-weight:500}
+.intro{text-align:center;max-width:620px;margin:0 auto 30px}
+.intro p{color:var(--soft);margin:14px auto 0}
+.filtros{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center;margin-bottom:18px}
+.chip{min-height:44px;padding:0 4px;border:0;border-bottom:1px solid transparent;background:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.buscar{display:block;margin:0 auto 40px;min-height:44px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);padding:0 4px;font:16px Jost,sans-serif;width:min(380px,100%);text-align:center}
+.buscar:focus{outline:0;border-color:var(--ink)}
+.famsel{text-align:center;margin:-26px 0 34px;font-size:14px;color:var(--soft)}.famsel button{border:0;background:none;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:48px 28px}
+.p{display:flex;flex-direction:column;text-align:center;align-items:center}
+.nicho{position:relative;width:100%;aspect-ratio:4/5;background:linear-gradient(180deg,#ece3d5,#e3d7c4);display:flex;align-items:center;justify-content:center;padding:12%;overflow:hidden}
+.nicho::after{content:"";position:absolute;left:22%;right:22%;bottom:9%;height:7%;background:radial-gradient(closest-side,rgba(60,35,20,.32),transparent);z-index:0}
+.nicho img{position:relative;z-index:1;max-height:84%;max-width:100%;object-fit:contain;margin-top:auto;margin-bottom:3%;filter:drop-shadow(0 10px 8px rgba(60,35,20,.28));transition:transform .5s}
+.nicho.foto{padding:0}.nicho.foto img{max-height:none;width:100%;height:100%;object-fit:cover;margin:0;filter:none}.nicho.foto::after{display:none}
+.oferta{position:absolute;z-index:2;top:10px;left:10px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:500;letter-spacing:.06em;padding:4px 9px;white-space:nowrap;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis}
+.num{display:block;margin-top:18px;font-size:12px;letter-spacing:.2em;color:var(--oro2)}
+.p h3{font-size:22px;text-transform:uppercase;letter-spacing:.08em;margin:4px 0 4px}
+.fam{color:var(--soft);font-size:13px}
+.notas{color:var(--soft);font-size:14px;margin:6px 0 8px;max-width:30ch}
+.precio{display:flex;align-items:baseline;justify-content:center;gap:10px;margin-top:auto;white-space:nowrap}.precio b{font-size:20px;font-weight:500}.precio s,.precio span{color:var(--soft);font-size:14px}
+.agregar{margin-top:12px;width:100%;min-height:44px;border:1px solid var(--ink);border-radius:2px;background:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
 .agregar:hover,.agregar.ok{background:var(--ink);color:var(--bg)}
-.vacio{grid-column:1/-1;color:var(--soft);padding:30px 0}
-.cod{font-size:13px;color:var(--soft)}
-.ver{all:unset;cursor:pointer;display:block;border-radius:999px 999px 8px 8px}
+.vacio{grid-column:1/-1;color:var(--soft);padding:30px 0;text-align:center}
+.cod{font-size:12px;color:var(--soft)}
+.ver{all:unset;cursor:pointer;display:block;width:100%}
 .ver:focus-visible{outline:2px solid var(--oro);outline-offset:4px}
-.ver .nicho{display:flex}
-.lupa{position:absolute;z-index:2;top:12%;left:50%;transform:translate(-50%,6px);opacity:0;background:rgba(236,230,218,.92);color:#1c2116;font-size:13px;font-weight:500;padding:6px 14px;border-radius:99px;white-space:nowrap;transition:opacity .25s,transform .25s;pointer-events:none}
-.ver:hover .lupa,.ver:focus-visible .lupa{opacity:1;transform:translate(-50%,0)}
-@media (hover:none){.lupa{display:none}}
-.verlink{display:inline-block;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;margin-top:2px}
-.ver h3{transition:color .2s}.ver:hover h3{color:var(--oro2)}
-.int{display:block;color:var(--oro2);letter-spacing:3px;font-size:13px;margin-top:4px}
+.ver:hover .nicho img{transform:translateY(-5px)}
+.ver:hover h3{color:var(--oro2)}
+.verlink{display:inline-block;width:auto;font-size:12px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid currentColor;padding:6px 0 2px;margin-bottom:12px}
+.int{display:block;color:var(--oro2);letter-spacing:3px;font-size:11px;margin-top:4px}
 /* ficha de cada perfume */
-.ficha{position:fixed;inset:0;z-index:26;display:grid;place-items:center;padding:16px;background:rgba(10,12,7,.62);opacity:0;pointer-events:none;transition:opacity .25s}
+.ficha{position:fixed;inset:0;z-index:26;display:grid;place-items:center;padding:16px;background:rgba(28,20,16,.6);opacity:0;pointer-events:none;transition:opacity .25s}
 .ficha.on{opacity:1;pointer-events:auto}
-.ficha-c{position:relative;width:min(980px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--panel);border-radius:22px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);transform:translateY(14px);transition:transform .3s;overscroll-behavior:contain}
+.ficha-c{position:relative;width:min(980px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--panel);border-radius:3px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);transform:translateY(14px);transition:transform .3s;overscroll-behavior:contain}
 .ficha.on .ficha-c{transform:none}
-.ficha .nicho{aspect-ratio:auto;height:100%;min-height:460px;border-radius:22px 0 0 22px;padding:12% 12% 0}
+.ficha .nicho{aspect-ratio:auto;height:100%;min-height:480px;padding:10% 14%}
 .ficha .nicho.foto{padding:0}
 .ficha .nicho.foto img{width:100%;height:100%;max-height:none;object-fit:cover;position:absolute;inset:0}
-.ficha .nicho img{max-height:82%}
-.ficha-t{padding:34px 30px 28px;display:flex;flex-direction:column;gap:12px}
-.ficha-t h2{font-size:clamp(30px,4vw,42px)}
-.ficha-t .tipo{color:var(--oro2);font-size:15px;margin-top:-6px}
+.ficha .nicho img{max-height:86%}
+.ficha-t{padding:36px 32px 28px;display:flex;flex-direction:column;gap:12px}
+.ficha-t h2{font-size:clamp(32px,4vw,44px);text-transform:uppercase;letter-spacing:.06em}
+.ficha-t .tipo{color:var(--oro2);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:-4px}
 .ficha-t .desc{margin:0;color:var(--ink);font-size:16px}
 .datos{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:4px 0 0;font-size:15px;border-top:1px solid var(--line);padding-top:14px}
-.datos dt{color:var(--soft)}.datos dd{margin:0}
+.datos dt{color:var(--soft);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}.datos dd{margin:0}
 .puntos{color:var(--oro2);letter-spacing:4px}
-.incluye{background:light-dark(#efe7d6,#262c1e);border-left:3px solid var(--oro);padding:10px 14px;border-radius:6px;font-size:15px;margin:0}
-.ficha-precio{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:4px}.ficha-precio b{font-size:30px;font-weight:600}.ficha-precio s{color:var(--soft)}.ficha-precio .oferta{position:static;transform:none}
+.incluye{background:#efe5d5;border-left:2px solid var(--oro);padding:10px 14px;font-size:15px;margin:0}
+.ficha-precio{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:4px}.ficha-precio b{font-size:30px;font-weight:500}.ficha-precio s{color:var(--soft)}.ficha-precio .oferta{position:static}
 .ficha-acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.ficha-acc .agregar{margin:0;flex:1;min-width:200px;min-height:48px}
-.ficha-acc .btn{justify-content:center}
+.ficha-acc .agregar{margin:0;flex:1;min-width:200px;min-height:48px;width:auto}
+.ficha-acc .chip{border:1px solid var(--line);padding:0 18px;color:var(--ink);min-height:48px}
 .ficha .cerrar{position:absolute;top:12px;right:12px;z-index:3;background:var(--panel)}
 .ficha-nav{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
-.ficha-nav button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;font-size:14px;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-@media(max-width:760px){.ficha{padding:0;place-items:end center}.ficha-c{grid-template-columns:1fr;border-radius:22px 22px 0 0;max-height:94dvh}.ficha .nicho{min-height:0;height:auto;aspect-ratio:1/1;border-radius:22px 22px 0 0;padding:10% 24% 0}.ficha .nicho.foto{aspect-ratio:1/1;padding:0}.ficha-t{padding:22px 18px 24px}}
-@media(max-width:760px){.intro{grid-template-columns:1fr}.buscar{margin-left:0;width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.p h3{font-size:20px}.notas{font-size:14px}}
+.ficha-nav button{min-height:44px;padding:0 4px;border:0;background:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft)}.ficha-nav button:hover{color:var(--ink)}
+@media(max-width:760px){.ficha{padding:0;place-items:end center}.ficha-c{grid-template-columns:1fr;border-radius:4px 4px 0 0;max-height:94dvh}.ficha .nicho{min-height:0;height:auto;aspect-ratio:1/1;padding:8% 24%}.ficha .nicho.foto{aspect-ratio:1/1;padding:0}.ficha-t{padding:22px 18px 24px}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}.p h3{font-size:18px;letter-spacing:.05em}.notas{font-size:13px}.filtros{gap:0 16px}.oferta{font-size:10px;top:6px;left:6px;padding:3px 7px}}
 </style>
-<section class="band" id="coleccion"><div class="wrap">
-  <div class="intro"><h2>La colección</h2><p>Cada frasco con sus notas y el precio de la Campaña 13. Agrégalos a tu pedido y nos lo envías por WhatsApp en un solo mensaje.</p></div>
+<section class="band" id="coleccion" style="padding-top:clamp(56px,8vw,100px)"><div class="wrap">
+  <div class="intro"><span class="eti">Campaña 13</span><h2 class="tit">La colección</h2><p>Cada frasco con sus notas y el precio del catálogo. Agrégalos a tu pedido y nos lo envías por WhatsApp en un solo mensaje.</p></div>
   <div class="filtros" role="group" aria-label="Filtrar perfumes">
     <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
     <button class="chip" data-f="mujer" id="ella" aria-pressed="false">Para ella</button>
     <button class="chip" data-f="hombre" id="el" aria-pressed="false">Para él</button>
-    <button class="chip" data-f="sets" aria-pressed="false">Sets de regalo</button>
+    <button class="chip" data-f="sets" id="sets" aria-pressed="false">Sets de regalo</button>
     <button class="chip" data-f="colonias" aria-pressed="false">Colonias</button>
-    <input class="buscar" id="buscar" type="search" placeholder="Busca un perfume o una nota: vainilla, cuero…" aria-label="Buscar perfume o nota">
   </div>
+  <input class="buscar" id="buscar" type="search" placeholder="Busca un perfume o una nota: vainilla, cuero…" aria-label="Buscar perfume o nota">
+  <p class="famsel" id="famsel" hidden></p>
   <div class="grid" id="grid"></div>
 </div></section>
 
 <style>
-.pedir{background:var(--olivo);color:var(--marmol)}
-.pedir h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:30px}
-.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;list-style:none;padding:0;margin:0;counter-reset:n}
-.pasos li{counter-increment:n;border-top:1px solid rgba(201,164,92,.5);padding-top:18px}
-.pasos li::before{content:counter(n);font-family:Marcellus,serif;font-size:44px;color:var(--oro);display:block;line-height:1;margin-bottom:10px}
-.pasos h3{font-size:24px;margin-bottom:6px}.pasos p{margin:0;color:#cfc8b6}
+.historias{background:var(--ciruela);color:#f1e4dc}
+.historias .tit{margin-bottom:10px}.historias .sub{text-align:center;color:#d6bfb8;margin:0 auto 34px;max-width:520px}
+.tiras{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*18px)/3.6);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.tira{all:unset;cursor:pointer;scroll-snap-align:start;display:block}
+.tira .tx{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#2a1418}
+.tira .tx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(var(--z,2.4));transform-origin:var(--o,50% 55%);filter:saturate(1.1) contrast(1.05);transition:transform .8s}
+.tira .tx::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(30,10,15,.55))}
+.tira .tx b{position:absolute;left:14px;bottom:12px;z-index:1;font:500 26px/1 var(--serif);color:#fff;letter-spacing:.04em}
+.tira:hover .tx img{transform:scale(calc(var(--z,2.4) * 1.06))}
+.tira:focus-visible{outline:2px solid var(--oro);outline-offset:4px}
+.tira p{margin:12px 0 0;font:500 17px/1.35 var(--serif);color:#e6d3cb}
+@media(max-width:760px){.tiras{grid-auto-columns:64%;margin-right:-16px;padding-right:16px}}
+</style>
+<section class="band historias" id="familias"><div class="wrap">
+  <h2 class="tit">Familias de aroma</h2>
+  <p class="sub">Elige por lo que te hace sentir. Toca una familia y te mostramos sus perfumes.</p>
+  <div class="tiras" id="tiras"></div>
+</div></section>
+
+<style>
+.sets-b{background:var(--arena)}
+.sets-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+.caja{position:relative;display:flex}
+.caja-in{position:relative;width:100%;height:clamp(260px,30vw,380px);background:linear-gradient(180deg,#c9ad86,#d8c09c);box-shadow:inset 0 10px 18px rgba(80,50,25,.35),0 24px 30px -18px rgba(80,50,25,.5);display:flex;align-items:flex-end;justify-content:center;gap:6%;padding:0 8% 10%;border:6px solid #e9dcc6}
+.caja-in::before{content:"ATENEA · REGALOS";position:absolute;bottom:3%;left:50%;transform:translateX(-50%);white-space:nowrap;font:600 11px/1 var(--serif);letter-spacing:.4em;color:rgba(90,60,30,.45)}
+.caja-in img{height:78%;width:auto;filter:drop-shadow(0 10px 8px rgba(60,35,20,.35))}
+.caja-in img:nth-child(2){height:92%}
+.sets-card{background:var(--bg);padding:clamp(28px,4vw,48px);margin-left:-12%;position:relative;box-shadow:0 20px 40px -28px rgba(60,35,20,.5)}
+.sets-card h2{font-size:clamp(30px,3.6vw,44px);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.sets-card p{color:var(--soft);margin:0 0 22px}
+@media(max-width:760px){.sets-in{grid-template-columns:1fr}.caja-in{padding-bottom:16%}.sets-card{margin:-28px 12px 0}}
+</style>
+<section class="band sets-b" id="regalos"><div class="wrap sets-in">
+  <div class="caja"><div class="caja-in"><img src="img/ccori-rose.webp" alt="Set Ccori Rosé" loading="lazy"><img src="img/gaia.webp" alt="Set Gaïa" loading="lazy"><img src="img/soy.webp" alt="Set Soy" loading="lazy"></div></div>
+  <div class="sets-card"><span class="eti">Para regalar</span><h2>Sets de regalo</h2><p>Perfume, loción y desodorante con el mismo aroma, listos para regalar en Navidad. Nueve sets con precio de campaña.</p><button class="btn" id="ver-sets" style="background:var(--ink);color:var(--bg)">Ver los sets</button></div>
+</div></section>
+
+<style>
+.pedir{background:radial-gradient(50% 70% at 50% 0%,#3a271b,var(--cafe) 70%);color:#efe2d0;text-align:center}
+.pedir .eti{color:#d9b27c}
+.pedir h2{font-size:clamp(32px,4.6vw,56px);margin:0 auto 44px;max-width:16ch}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;list-style:none;padding:0;margin:0;counter-reset:n;text-align:left}
+.pasos li{counter-increment:n;border-top:1px solid rgba(217,178,124,.4);padding-top:18px}
+.pasos li::before{content:"0" counter(n);font:500 15px/1 Jost,sans-serif;letter-spacing:.2em;color:#d9b27c;display:block;margin-bottom:12px}
+.pasos h3{font-size:26px;margin-bottom:6px}.pasos p{margin:0;color:#c9b8a3}
 @media(max-width:760px){.pasos{grid-template-columns:1fr}}
 </style>
 <section class="band pedir" id="pedir"><div class="wrap">
-  <h2>Cómo pedir</h2>
+  <span class="eti">Cómo pedir</span>
+  <h2>Elegido con calma, entregado en tus manos.</h2>
   <ol class="pasos">
     <li><h3>Elige tus perfumes</h3><p>Toca «Agregar al pedido» en los que te gusten. Puedes llevar varios y cambiar las cantidades.</p></li>
-    <li><h3>Envía tu pedido</h3><p>Abre «Mi pedido» y toca «Enviar por WhatsApp». El mensaje va listo con los nombres, códigos y el total.</p></li>
+    <li><h3>Envía tu pedido</h3><p>Abre «Pedido» y toca «Enviar por WhatsApp». El mensaje va listo con los nombres, códigos y el total.</p></li>
     <li><h3>Recíbelo</h3><p>Te confirmamos el stock, coordinamos el pago y la entrega. Las ofertas valen hasta el 30 de diciembre o hasta agotar stock.</p></li>
   </ol>
 </div></section>
 
 <style>
-.qr-band{background:var(--bg);text-align:center}
-.qr-band h2{font-size:clamp(30px,4vw,46px);margin-bottom:8px}
-.qr-band>.wrap>p{color:var(--soft);margin:0 auto 28px;max-width:440px}
-.qr{display:inline-flex;flex-direction:column;align-items:center;gap:14px;padding:22px 22px 18px;border-radius:999px 999px 18px 18px;background:radial-gradient(80% 60% at 50% 30%,#3b4329,#1c2116 70%);border:1px solid rgba(201,164,92,.5);color:var(--marmol);text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s;font:inherit}
-.qr:hover{transform:translateY(-4px);box-shadow:0 24px 40px -22px rgba(0,0,0,.6)}
+.qr-band{text-align:center}
+.qr-band .tit{margin-bottom:10px}
+.qr-band>.wrap>p{color:var(--soft);margin:0 auto 30px;max-width:440px}
+.qr{display:inline-flex;flex-direction:column;align-items:center;gap:12px;padding:22px 22px 14px;background:var(--panel);border:1px solid var(--line);border-radius:2px;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s;font:inherit}
+.qr:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(60,35,20,.5)}
 .qr:active{transform:scale(.98)}
-.qr-marco{position:relative;margin-top:44px;background:#ece6da;padding:14px;border-radius:14px;width:min(220px,62vw);aspect-ratio:1}
+.qr-marco{position:relative;width:min(220px,62vw);aspect-ratio:1}
 .qr-marco img{width:100%;height:100%;display:block}
-.qr-marco span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;background:#1c2116;color:var(--oro);display:grid;place-items:center;font:20px Marcellus,serif;border:3px solid #ece6da}
-.qr b{font-weight:500;font-size:16px;color:var(--oro);min-height:44px;display:flex;align-items:center}
-.qr-baja{display:block;margin-top:16px;font-size:14px;color:var(--soft)}
+.qr-marco span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;background:var(--cafe);color:#d9b27c;display:grid;place-items:center;font:600 22px var(--serif);border:3px solid #fff}
+.qr b{font-weight:500;font-size:12px;letter-spacing:.18em;text-transform:uppercase;min-height:44px;display:flex;align-items:center}
+.qr-baja{display:inline-block;margin-top:16px;font-size:14px;color:var(--soft);min-height:44px;line-height:44px}
 </style>
 <section class="band qr-band" id="qr"><div class="wrap">
-  <h2>Comparte la tienda</h2>
+  <h2 class="tit">Comparte la tienda</h2>
   <p>Escanea el código con la cámara de tu celular, o tócalo para compartir el link con quien quieras.</p>
   <button class="qr" id="qr-btn" type="button" aria-label="Compartir el link de Atenea Parfums">
     <span class="qr-marco"><img src="img/qr-tienda.svg" alt="Código QR de atenea-parfums.github.io" width="220" height="220"><span aria-hidden="true">A</span></span>
     <b id="qr-txt">Toca para compartir</b>
-  </button>
+  </button><br>
   <a class="qr-baja" href="img/qr-tienda.svg" download="QR-Atenea-Parfums.svg">Descargar el QR para imprimir</a>
 </div></section>
 <script>{const b=document.getElementById('qr-btn'),t=document.getElementById('qr-txt'),url='https://atenea-parfums.github.io/';
 b.addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:'Atenea Parfums',text:'Mira los perfumes de Atenea Parfums:',url});return}await navigator.clipboard.writeText(url);t.textContent='Link copiado'}catch(e){if(e.name!=='AbortError')t.textContent=url}setTimeout(()=>t.textContent='Toca para compartir',2500)})}</script>
 
 <style>
-.pie{background:#11140c;color:#b3ad9e;font-size:15px}
+.pie{background:var(--cafe);color:#b6a593;font-size:15px}
 .pie .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:30px}
-.pie .logo{color:var(--marmol);font-size:22px;margin-bottom:12px}
+.pie .logo{color:#f2e6d4;display:inline-block;margin-bottom:12px}
 .pie p{margin:0 0 10px;max-width:640px}
 @media(max-width:760px){.pie .wrap{grid-template-columns:1fr}}
 </style>
 <footer class="band pie"><div class="wrap">
-  <div><a class="logo" href="#inicio">ATENEA<small>PARFUMS</small></a><p>Pedidos por WhatsApp: <span id="numTxt"></span></p></div>
+  <div><a class="logo" href="#inicio">Atenea <small>Parfums</small></a><p>Pedidos por WhatsApp: <span id="numTxt"></span></p></div>
   <div><p>Atenea Parfums es un negocio independiente que vende productos Yanbal. Yanbal y los nombres de sus perfumes son marcas de Yanbal International; esta página no es una página oficial de Yanbal.</p>
   <p>Precios del catálogo Yanbal Perú, Campaña 13 de 2026, válidos del 5 al 30 de diciembre de 2026 o hasta agotar stock. Las imágenes son referenciales.</p></div>
 </div></footer>
 
 <style>
-.capa{position:fixed;inset:0;background:rgba(10,12,7,.55);z-index:30;opacity:0;pointer-events:none;transition:opacity .25s}
+.capa{position:fixed;inset:0;background:rgba(28,20,16,.55);z-index:30;opacity:0;pointer-events:none;transition:opacity .25s}
 .capa.on{opacity:1;pointer-events:auto}
 .panel{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--panel);z-index:31;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;padding:22px}
 .panel.on{transform:none}
-.panel h2{font-size:30px}.cerrar{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:99px;border:1px solid var(--line);background:none;font-size:20px}
+.panel h2{font-size:30px;text-transform:uppercase;letter-spacing:.08em}.cerrar{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:99px;border:1px solid var(--line);background:none;font-size:20px}
 .items{flex:1;overflow:auto;margin:18px 0;display:flex;flex-direction:column;gap:14px}
 .it{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
 .it img{width:56px;height:64px;object-fit:contain}.it b{display:block;font-weight:500}.it span{color:var(--soft);font-size:14px}
 .cant{display:flex;align-items:center;gap:6px}.cant button{width:36px;height:36px;border-radius:99px;border:1px solid var(--line);background:none}
-.total{display:flex;justify-content:space-between;font-size:20px;margin-bottom:6px}.total b{font-weight:600}
-.panel .btn{justify-content:center;width:100%}.nota{font-size:13px;color:var(--soft);margin:8px 0 0}
+.total{display:flex;justify-content:space-between;font-size:20px;margin-bottom:8px}.total b{font-weight:500}
+.panel .btn{width:100%;background:var(--ink);color:var(--bg)}.nota{font-size:13px;color:var(--soft);margin:8px 0 0}
+.panel .chip{border:1px solid var(--line);padding:0 12px;color:var(--ink)}
 </style>
 <div class="ficha" id="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-n" aria-hidden="true"><div class="ficha-c" id="ficha-c"></div></div>
 <div class="capa" id="capa"></div>
@@ -239,19 +290,33 @@ const WSP=''; // número de WhatsApp con código de país, sin + ni espacios. Ej
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sol=v=>'S/ '+(Number.isInteger(v)?v:v.toFixed(2));
 const dos=p=>p.of.startsWith('2×1');
-// escena del templo: [id, izquierda %, base %, alto %, capa]
-const ESC=[['gaia-eternal',20,23,50,1],['temptation-mystic',32,23,30,2],['ohm',68,23,38,1],['solo-elixir',80,23,36,2],['ccori',50,37,40,3],['icono',10,15,26,4],['cielo-rosa',39,15,22,5],['di-que-si',61,15,22,5],['zentro-prive',91,15,34,4]];
-$('#escena').insertAdjacentHTML('beforeend',ESC.map(([id,x,b,h,z])=>{const p=D.find(q=>q.id===id);return `<a class="f" href="#perfume-${id}" style="left:${x}%;bottom:${b}%;height:${h}%;z-index:${z}" title="${esc(p.n)}"><img src="img/${id}.webp" alt="${esc(p.n)}"></a>`}).join(''));
+// repisa de la portada: [id, alto %]
+const ESC=[['icono',52],['gaia-eternal',100],['temptation-mystic',60],['cielo-rosa',46],['ccori-rubi',72],['di-que-si',46],['ohm',78],['solo-elixir',74],['zentro-prive',68]];
+$('#escena').innerHTML=ESC.map(([id,h])=>{const p=D.find(q=>q.id===id);return `<a class="f" href="#perfume-${id}" style="height:${h}%" title="${esc(p.n)}"><img src="img/${id}.webp" alt="${esc(p.n)}"></a>`}).join('');
+// familias de aroma: [clave, nombre, texto, imagen, zoom, centro]
+const FAM=[['ambarado','Ambarado','Vainilla, ámbar y especias que abrigan la piel.','ccori',2.3,'50% 62%'],
+ ['floral','Floral','Rosas, jazmín y orquídeas recién abiertas.','cielo-rosa',2.2,'50% 60%'],
+ ['frutal','Frutal','Frutas jugosas y dulces que despiertan.','mix-chic-berry',1.15,'50% 50%'],
+ ['maderoso','Maderoso','Cedro, vetiver y cuero con carácter.','solo-elixir',2.3,'50% 58%'],
+ ['herbal','Herbal y cítrico','Frescura verde y limpia para todo el día.','ohm',2.4,'50% 60%'],
+ ['chypre','Chypre','Musgo y pachulí: elegancia con misterio.','temptation-mystic',2.2,'50% 62%']];
+$('#tiras').innerHTML=FAM.map(([k,n,t,img,z,o])=>`<button class="tira" data-fam="${k}"><span class="tx"><img loading="lazy" src="img/${img}.webp" alt="" style="--z:${z};--o:${o}"><b>${n}</b></span><p>${t}</p></button>`).join('');
 // colección
-let filtro='todos',texto='';
-function tarjeta(p){const precio=dos(p)?`<b>${sol(p.p)}</b><span>por 2</span>`:`<b>${sol(p.p)}</b>${p.o?`<s>${sol(p.o)}</s>`:''}`;
-  return `<article class="p" id="p-${p.id}"><button class="ver" data-ficha="${p.id}" aria-label="Ver características de ${esc(p.n)}"><span class="nicho${p.rect?' foto':''}"><span class="oferta">${esc(p.of)}</span><img loading="lazy" src="img/${p.id}.webp" alt="${esc(p.n)}"><span class="lupa">Ver características</span></span>
-  <h3>${esc(p.n)}</h3></button><span class="fam">${esc(p.f)}, ${esc(p.t)}${p.ml&&!p.s?' '+p.ml+' ml':''}</span>${p.i?`<span class="int" aria-label="Intensidad ${p.i} de 5">${'●'.repeat(p.i)}${'○'.repeat(5-p.i)}</span>`:''}<p class="notas">${esc(p.no)}. ${esc(p.x)}</p><button class="ver verlink" data-ficha="${p.id}" tabindex="-1" aria-hidden="true">Ver características ›</button>
+let filtro='todos',texto='',fam='';
+const sinTilde=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function tarjeta(p){const k=String(D.indexOf(p)+1).padStart(2,"0");const precio=dos(p)?`<b>${sol(p.p)}</b><span>por 2</span>`:`<b>${sol(p.p)}</b>${p.o?`<s>${sol(p.o)}</s>`:''}`;
+  return `<article class="p" id="p-${p.id}"><button class="ver" data-ficha="${p.id}" aria-label="Ver características de ${esc(p.n)}"><span class="nicho${p.rect?' foto':''}"><span class="oferta">${esc(p.of)}</span><img loading="lazy" src="img/${p.id}.webp" alt="${esc(p.n)}"></span>
+  <span class="num">N.º ${k}</span><h3>${esc(p.n)}</h3></button><span class="fam">${esc(p.f)}, ${esc(p.t)}${p.ml&&!p.s?' '+p.ml+' ml':''}</span>${p.i?`<span class="int" aria-label="Intensidad ${p.i} de 5">${'●'.repeat(p.i)}${'○'.repeat(5-p.i)}</span>`:''}<p class="notas">${esc(p.no)}. ${esc(p.x)}</p><button class="ver verlink" data-ficha="${p.id}" tabindex="-1" aria-hidden="true">Ver ficha</button>
   <div class="precio">${precio}</div><span class="cod">Código ${esc(p.c)}</span><button class="agregar" data-id="${p.id}">Agregar al pedido</button></article>`}
 function pintar(){const t=texto.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-  const L=D.filter(p=>(filtro==='todos'||(filtro==='mujer'&&p.l==='mujer')||(filtro==='hombre'&&p.l==='hombre')||(filtro==='sets'&&p.s)||(filtro==='colonias'&&p.col))&&(!t||(p.n+' '+p.no+' '+p.f+' '+p.t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(t)));
+  const L=D.filter(p=>(filtro==='todos'||(filtro==='mujer'&&p.l==='mujer')||(filtro==='hombre'&&p.l==='hombre')||(filtro==='sets'&&p.s)||(filtro==='colonias'&&p.col))&&(!fam||(fam==='herbal'?/herbal|citrico/:new RegExp(fam)).test(sinTilde(p.f)))&&(!t||(p.n+' '+p.no+' '+p.f+' '+p.t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(t)));
   $('#grid').innerHTML=L.length?L.map(tarjeta).join(''):`<p class="vacio">No encontramos «${esc(texto)}». Prueba con otra nota, como vainilla, cuero o jazmín, o mira todos los perfumes.</p>`; marcar();}
-document.querySelectorAll('.chip[data-f]').forEach(b=>b.addEventListener('click',()=>{filtro=b.dataset.f;document.querySelectorAll('.chip[data-f]').forEach(c=>c.setAttribute('aria-pressed',c===b));pintar();if(b.id)$('#coleccion').scrollIntoView()}));
+document.querySelectorAll('.chip[data-f]').forEach(b=>b.addEventListener('click',()=>{filtro=b.dataset.f;fam='';$('#famsel').hidden=true;document.querySelectorAll('.chip[data-f]').forEach(c=>c.setAttribute('aria-pressed',c===b));pintar();if(b.id)$('#coleccion').scrollIntoView()}));
+function verFamilia(k){fam=k;filtro='todos';document.querySelectorAll('.chip[data-f]').forEach(c=>c.setAttribute('aria-pressed',!k&&c.dataset.f==='todos'));
+  const f=FAM.find(x=>x[0]===k);$('#famsel').hidden=!k;if(k)$('#famsel').innerHTML=`Familia <b>${f[1]}</b> · <button id="famx">Ver todos los perfumes</button>`;pintar()}
+$('#tiras').addEventListener('click',e=>{const t=e.target.closest('.tira');if(t){verFamilia(t.dataset.fam);$('#coleccion').scrollIntoView()}});
+$('#famsel').addEventListener('click',e=>{if(e.target.id==='famx')verFamilia('')});
+$('#ver-sets').addEventListener('click',()=>$('#sets').click());
 $('#buscar').addEventListener('input',e=>{texto=e.target.value.trim();pintar()});
 document.querySelectorAll('.top nav a[href="#ella"],.top nav a[href="#el"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$(a.getAttribute('href')).click()}));
 // pedido
@@ -304,5 +369,6 @@ addEventListener('keydown',e=>{if(!$('#ficha').classList.contains('on'))return;i
 pintar();panel();
 if(location.hash.startsWith('#perfume-'))ficha(location.hash.slice(9));
 }</script>
+
 </body>
 </html>
