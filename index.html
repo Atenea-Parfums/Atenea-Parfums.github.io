@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atenea Parfums</title>
+<meta name="description" content="Atenea Parfums: perfumes Yanbal para ella y para él, con las ofertas de la Campaña 13 (5 al 30 de diciembre de 2026). Pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: casa de perfumes, nocturna y sabia; pocas palabras, mucho aire.
+   IDEA: el templo de Atenea de noche: cada perfume es una ofrenda sobre mármol, bajo un haz de luz dorada.
+   PICTURE: escena de gradas de mármol con nueve frascos reales y su reflejo; luego cada producto en su nicho en arco.
+   COLOUR and TYPE: olivo noche #1c2116 dominante, mármol #ece6da de apoyo, oro mate #c9a45c como acento. Marcellus (letra de inscripción romana) + Jost.
+   LAYOUT: escena centrada a todo el ancho, colección en vitrinas de arco, pedido en un panel lateral. */
+:root{color-scheme:light dark;--bg:light-dark(#efe9de,#14170f);--ink:light-dark(#1c2116,#ece6da);--soft:light-dark(#5b5f4d,#b3ad9e);--panel:light-dark(#f8f4ec,#1d2217);--line:light-dark(#d6ccb8,#353b2b);--olivo:#1c2116;--marmol:#ece6da;--oro:#c9a45c;--oro2:light-dark(#8a6a2c,#d8b874)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);color:var(--marmol);transition:background .3s}
+.top.solid{background:rgba(20,23,15,.92);backdrop-filter:blur(8px)}
+.logo{font-family:Marcellus,serif;font-size:20px;letter-spacing:.32em;text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo small{font-family:Jost,sans-serif;font-size:10px;letter-spacing:.5em;color:var(--oro);margin-top:5px}
+.top nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}.top nav a{text-decoration:none;font-size:15px;opacity:.85}.top nav a:hover{opacity:1;color:var(--oro)}
+.bolsa{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(201,164,92,.6);background:none;color:var(--marmol);display:flex;align-items:center;gap:8px}
+.bolsa b{background:var(--oro);color:#1c2116;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px}
+@media(max-width:720px){.top nav{display:none}.logo{font-size:16px}}
+
+.hero{background:radial-gradient(60% 70% at 50% 18%,#3a4228 0%,#1c2116 55%,#11140c 100%);color:var(--marmol);padding:110px max(4vw,12px) 0;text-align:center;overflow:hidden;position:relative}
+.hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:.04em}
+.hero p{max-width:560px;margin:14px auto 0;color:#cfc8b6;font-size:17px}
+.campana{display:inline-block;margin-bottom:18px;color:var(--oro);font-size:15px;border:1px solid rgba(201,164,92,.45);border-radius:99px;padding:5px 16px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{min-height:48px;padding:0 26px;border-radius:99px;border:0;background:var(--oro);color:#1c2116;font-weight:600;display:inline-flex;align-items:center;text-decoration:none;font-size:16px}
+.btn.lin{background:none;border:1px solid rgba(236,230,218,.5);color:var(--marmol);font-weight:500}
+.escena{position:relative;width:min(1180px,100%);margin:26px auto 0;aspect-ratio:16/7.4}
+.haz{position:absolute;left:50%;top:-30%;width:46%;height:120%;transform:translateX(-50%);background:linear-gradient(180deg,rgba(236,206,140,.38),rgba(236,206,140,0) 80%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);filter:blur(6px);animation:respira 7s ease-in-out infinite}
+@keyframes respira{50%{opacity:.6}}
+.grada{position:absolute;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#f2ede3 0%,#d9d1c2 18%,#bdb3a1 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 30px 40px -20px rgba(0,0,0,.6)}
+.grada::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(120,110,95,.07) 0 2px,transparent 2px 40px)}
+.g1{bottom:0;width:100%;height:15%}.g2{bottom:15%;width:72%;height:8%}.g3{bottom:23%;width:22%;height:14%}
+.f{position:absolute;transform:translateX(-50%);-webkit-box-reflect:below 0 linear-gradient(transparent 72%,rgba(255,255,255,.22));filter:drop-shadow(0 14px 14px rgba(0,0,0,.45));transition:transform .5s}
+.f img{height:100%;width:auto;display:block}
+.f:hover{transform:translateX(-50%) translateY(-6px)}
+.rotulo{position:absolute;left:50%;bottom:3.5%;transform:translateX(-50%);font-family:Marcellus,serif;color:#5a5240;font-size:clamp(11px,1.3vw,16px);letter-spacing:.3em;white-space:nowrap;z-index:5}
+@media(max-width:600px){.escena{aspect-ratio:4/3.1;width:150%;margin-left:-25%}.hero p{font-size:16px}}
+</style>
+<header class="top" id="top">
+  <a class="logo" href="#inicio">ATENEA<small>PARFUMS</small></a>
+  <nav aria-label="Secciones"><a href="#coleccion">Colección</a><a href="#ella">Para ella</a><a href="#el">Para él</a><a href="#pedir">Cómo pedir</a></nav>
+  <button class="bolsa" id="abrir" aria-label="Ver mi pedido">Mi pedido <b id="cuenta">0</b></button>
+</header>
+
+<section class="hero" id="inicio">
+  <span class="campana">Campaña 13: del 5 al 30 de diciembre</span>
+  <h1>Atenea Parfums</h1>
+  <p>Los perfumes Yanbal más deseados de la temporada, con descuentos de hasta 55 %. Elige el tuyo y te lo llevamos.</p>
+  <div class="cta"><a class="btn" href="#coleccion">Ver la colección</a><a class="btn lin" href="#pedir">Cómo pedir</a></div>
+  <div class="escena" id="escena" aria-label="Frascos de Gaïa Eternal, Temptation Mystic, Ccori, Ohm, Solo Elixir, Ícono, Cielo en Rosa, Di que Sí y Zentro Privé sobre gradas de mármol">
+    <div class="haz"></div>
+    <div class="grada g1"></div><div class="grada g2"></div><div class="grada g3"></div>
+    <span class="rotulo">LA OFRENDA DE NAVIDAD</span>
+  </div>
+</section>
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:28px}
+.intro h2{font-size:clamp(32px,4.4vw,52px)}.intro p{color:var(--soft);margin:0;max-width:520px}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px}
+.chip{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:none}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.buscar{margin-left:auto;min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 18px;font:16px Jost,sans-serif;width:min(260px,100%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 26px}
+.p{display:flex;flex-direction:column}
+.nicho{position:relative;aspect-ratio:4/5;border-radius:999px 999px 6px 6px;background:radial-gradient(80% 60% at 50% 30%,#3b4329,#1c2116 70%);display:flex;align-items:flex-end;justify-content:center;padding:14% 12% 0;overflow:hidden}
+.nicho::after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:13%;background:linear-gradient(180deg,#ece6da,#bdb3a1);border-radius:3px 3px 0 0}
+.nicho img{position:relative;z-index:1;max-height:88%;max-width:100%;object-fit:contain;margin-bottom:12%;filter:drop-shadow(0 12px 10px rgba(0,0,0,.5))}
+.nicho.foto{padding:0;align-items:stretch}.nicho.foto img{max-height:none;width:100%;height:100%;object-fit:cover;margin:0}.nicho.foto::after{display:none}
+.oferta{position:absolute;z-index:2;bottom:3%;left:50%;transform:translateX(-50%);background:var(--oro);color:#1c2116;font-size:13px;font-weight:600;padding:3px 12px;border-radius:99px;white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis}
+.p h3{font-size:24px;margin:16px 0 2px}
+.fam{color:var(--oro2);font-size:14px}
+.notas{color:var(--soft);font-size:15px;margin:6px 0 12px}
+.precio{display:flex;align-items:baseline;gap:10px;margin-top:auto;white-space:nowrap}.precio b{font-size:22px;font-weight:600}.precio s{color:var(--soft);font-size:15px}
+.agregar{margin-top:12px;min-height:44px;border-radius:99px;border:1px solid var(--ink);background:none;font-weight:500}
+.agregar:hover,.agregar.ok{background:var(--ink);color:var(--bg)}
+.vacio{grid-column:1/-1;color:var(--soft);padding:30px 0}
+.cod{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.buscar{margin-left:0;width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.p h3{font-size:20px}.notas{font-size:14px}}
+</style>
+<section class="band" id="coleccion"><div class="wrap">
+  <div class="intro"><h2>La colección</h2><p>Cada frasco con sus notas y el precio de la Campaña 13. Agrégalos a tu pedido y nos lo envías por WhatsApp en un solo mensaje.</p></div>
+  <div class="filtros" role="group" aria-label="Filtrar perfumes">
+    <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+    <button class="chip" data-f="mujer" id="ella" aria-pressed="false">Para ella</button>
+    <button class="chip" data-f="hombre" id="el" aria-pressed="false">Para él</button>
+    <button class="chip" data-f="sets" aria-pressed="false">Sets de regalo</button>
+    <button class="chip" data-f="colonias" aria-pressed="false">Colonias</button>
+    <input class="buscar" id="buscar" type="search" placeholder="Busca un perfume o una nota: vainilla, cuero…" aria-label="Buscar perfume o nota">
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.pedir{background:var(--olivo);color:var(--marmol)}
+.pedir h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:30px}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;list-style:none;padding:0;margin:0;counter-reset:n}
+.pasos li{counter-increment:n;border-top:1px solid rgba(201,164,92,.5);padding-top:18px}
+.pasos li::before{content:counter(n);font-family:Marcellus,serif;font-size:44px;color:var(--oro);display:block;line-height:1;margin-bottom:10px}
+.pasos h3{font-size:24px;margin-bottom:6px}.pasos p{margin:0;color:#cfc8b6}
+@media(max-width:760px){.pasos{grid-template-columns:1fr}}
+</style>
+<section class="band pedir" id="pedir"><div class="wrap">
+  <h2>Cómo pedir</h2>
+  <ol class="pasos">
+    <li><h3>Elige tus perfumes</h3><p>Toca «Agregar al pedido» en los que te gusten. Puedes llevar varios y cambiar las cantidades.</p></li>
+    <li><h3>Envía tu pedido</h3><p>Abre «Mi pedido» y toca «Enviar por WhatsApp». El mensaje va listo con los nombres, códigos y el total.</p></li>
+    <li><h3>Recíbelo</h3><p>Te confirmamos el stock, coordinamos el pago y la entrega. Las ofertas valen hasta el 30 de diciembre o hasta agotar stock.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.pie{background:#11140c;color:#b3ad9e;font-size:15px}
+.pie .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:30px}
+.pie .logo{color:var(--marmol);font-size:22px;margin-bottom:12px}
+.pie p{margin:0 0 10px;max-width:640px}
+@media(max-width:760px){.pie .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band pie"><div class="wrap">
+  <div><a class="logo" href="#inicio">ATENEA<small>PARFUMS</small></a><p>Pedidos por WhatsApp: <span id="numTxt"></span></p></div>
+  <div><p>Atenea Parfums es un negocio independiente que vende productos Yanbal. Yanbal y los nombres de sus perfumes son marcas de Yanbal International; esta página no es una página oficial de Yanbal.</p>
+  <p>Precios del catálogo Yanbal Perú, Campaña 13 de 2026, válidos del 5 al 30 de diciembre de 2026 o hasta agotar stock. Las imágenes son referenciales.</p></div>
+</div></footer>
+
+<style>
+.capa{position:fixed;inset:0;background:rgba(10,12,7,.55);z-index:30;opacity:0;pointer-events:none;transition:opacity .25s}
+.capa.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--panel);z-index:31;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;padding:22px}
+.panel.on{transform:none}
+.panel h2{font-size:30px}.cerrar{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:99px;border:1px solid var(--line);background:none;font-size:20px}
+.items{flex:1;overflow:auto;margin:18px 0;display:flex;flex-direction:column;gap:14px}
+.it{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.it img{width:56px;height:64px;object-fit:contain}.it b{display:block;font-weight:500}.it span{color:var(--soft);font-size:14px}
+.cant{display:flex;align-items:center;gap:6px}.cant button{width:36px;height:36px;border-radius:99px;border:1px solid var(--line);background:none}
+.total{display:flex;justify-content:space-between;font-size:20px;margin-bottom:6px}.total b{font-weight:600}
+.panel .btn{justify-content:center;width:100%}.nota{font-size:13px;color:var(--soft);margin:8px 0 0}
+</style>
+<div class="capa" id="capa"></div>
+<aside class="panel" id="panel" aria-label="Mi pedido" aria-hidden="true">
+  <h2>Mi pedido</h2><button class="cerrar" id="cerrar" aria-label="Cerrar">×</button>
+  <div class="items" id="items"></div>
+  <div class="total"><span>Total</span><b id="total">S/ 0</b></div>
+  <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+  <p class="nota">Si WhatsApp no se abre, escríbenos al <span id="numTxt2"></span> y pega tu pedido: <button class="chip" id="copiar" style="min-height:36px;margin-top:6px">Copiar pedido</button></p>
+</aside>
+<script>{
+const D=[{"id":"ccori","n":"Ccori","l":"mujer","t":"Parfum","ml":50,"p":107,"o":214,"of":"Oferta millonaria −50%","c":"231","no":"Rosa blanca, canela dulce y chocolate","f":"Ambarado floral","x":"Elegancia y poder.","s":false,"col":false,"rect":false},{"id":"ccori-rubi","n":"Ccori Rubí","l":"mujer","t":"Parfum","ml":50,"p":128,"o":214,"of":"−40%","c":"2035","no":"Nardos, ámbar y vainilla","f":"Ambarado floral","x":"Elegancia y sensualidad.","s":false,"col":false,"rect":false},{"id":"ccori-rose","n":"Ccori Rosé","l":"mujer","t":"Parfum + loción + desodorante","ml":50,"p":132,"o":296,"of":"Set −55%","c":"79779","no":"Ciruela, rosa damascena y vainilla","f":"Floral ambarado","x":"Set de regalo con el mismo aroma.","s":true,"col":false,"rect":false},{"id":"gaia","n":"Gaïa","l":"mujer","t":"Parfum + loción + desodorante","ml":50,"p":132,"o":296,"of":"Set −55%","c":"79866","no":"Jacarandá, magnolias y orquídeas","f":"Floral","x":"Revela la diosa que vive en ti.","s":true,"col":false,"rect":false},{"id":"gaia-elixir","n":"Gaïa Elixir","l":"mujer","t":"Parfum","ml":50,"p":107,"o":214,"of":"Oferta top −50% + labial gratis","c":"2197","no":"Jazmín sambac, azúcar caramelizado y ámbar rojo","f":"Ambarado floral","x":"Incluye Hydra-Lip Rosa Nude de regalo.","s":false,"col":false,"rect":false},{"id":"gaia-eternal","n":"Gaïa Eternal","l":"mujer","t":"Parfum","ml":50,"p":139,"o":214,"of":"−35%","c":"849","no":"Pera fresca, lirio del valle y musk","f":"Floral acuoso","x":"La luz eterna de una diosa. Sin alcohol.","s":false,"col":false,"rect":false},{"id":"cielo","n":"Cielo Edición Limitada","l":"mujer","t":"EDP + jabón + desodorante","ml":50,"p":102,"o":228,"of":"Set −55%","c":"81130","no":"Jazmín, flor de loto y musk","f":"Floral ambarado","x":"Edición limitada de Navidad.","s":true,"col":false,"rect":false},{"id":"cielo-rosa","n":"Cielo en Rosa","l":"mujer","t":"Eau de Parfum","ml":50,"p":90,"o":180,"of":"Oferta top −50% + loción gratis","c":"2211","no":"Rosa moderna, almendras tostadas y almizcle dulce","f":"Chypre floral","x":"La belleza del cambio.","s":false,"col":false,"rect":false},{"id":"temptation-mystic","n":"Temptation Mystic","l":"mujer","t":"EDP + brillo labial","ml":50,"p":108,"o":242,"of":"Set −55%","c":"79965","no":"Cerezas jugosas, espuma de café y amberwood","f":"Chypre frutal","x":"El mundo te espera, sedúcelo.","s":true,"col":false,"rect":false},{"id":"temptation","n":"Temptation","l":"mujer","t":"Eau de Parfum","ml":50,"p":88,"o":176,"of":"Oferta millonaria −50%","c":"238","no":"Rosa búlgara, gardenia y clavo de olor","f":"Floral especiado","x":"Toda la sensualidad y feminidad.","s":false,"col":false,"rect":false},{"id":"osadia-infinita","n":"Osadía Infinita","l":"mujer","t":"Eau de Parfum","ml":50,"p":114,"o":176,"of":"−35%","c":"2172","no":"Bayas doradas, mimosa y guayacán","f":"Floral frutal","x":"Poder y encanto latino.","s":false,"col":false,"rect":false},{"id":"osadia-mujer","n":"Osadía","l":"mujer","t":"Eau de Parfum","ml":50,"p":114,"o":176,"of":"−35% · #1 en ventas","c":"240","no":"Granada, flor de maracuyá y jengibre","f":"Frutal floral","x":"El perfume femenino más vendido de Yanbal.","s":false,"col":false,"rect":false},{"id":"icono","n":"Ícono","l":"mujer","t":"Eau de Parfum","ml":50,"p":90,"o":180,"of":"Oferta top −50% + loción gratis","c":"2191","no":"Clementina, ylang ylang y sándalo","f":"Floral maderoso","x":"Comienza tu leyenda.","s":false,"col":false,"rect":false},{"id":"dulce-vanidad","n":"Dulce Vanidad","l":"mujer","t":"Eau de Parfum","ml":50,"p":146,"o":null,"of":"2×1 · pide 1, recibe 2","c":"251","no":"Nectarina, frambuesa y anís estrella","f":"Ambarado frutal","x":"El regalo perfecto para esa amiga especial.","s":false,"col":false,"rect":false},{"id":"di-que-si","n":"Di que Sí","l":"mujer","t":"Eau de Parfum","ml":50,"p":73,"o":146,"of":"Oferta top −50% + tinte gratis","c":"2223","no":"Limón, manzana verde y jazmín","f":"Floral frutal","x":"Intenso y lleno de vitalidad.","s":false,"col":false,"rect":false},{"id":"xiss","n":"Xiss / Xiss Active","l":"mujer","t":"Eau de Toilette","ml":110,"p":49.5,"o":99,"of":"S/ 49.50 c/u","c":"249 · 2214","no":"Fresia y sándalo / mandarina y manzana verde","f":"Floral","x":"Para regalar y conectar.","s":false,"col":false,"rect":false},{"id":"soy","n":"Mini Set Colonias Soy","l":"mujer","t":"Colonias 2 × 60 ml","ml":60,"p":37,"o":68,"of":"Lanzamiento −45%","c":"827","no":"Soy Única (lichi, piña colada) y Soy Sexy (neroli, musk)","f":"Gourmand / maderoso","x":"Tus Soy favoritas en versión mini.","s":true,"col":true,"rect":false},{"id":"te-deseo","n":"Colonias Te Deseo","l":"mujer","t":"Colonia","ml":200,"p":34,"o":68,"of":"Oferta top −50% c/u","c":"906 · 907 · 905","no":"Amor, Felicidad e Ilusión","f":"Frutal / floral","x":"Edición limitada de Navidad.","s":false,"col":true,"rect":false},{"id":"mix-chic","n":"Mix & Chic","l":"mujer","t":"Colonia","ml":200,"p":76,"o":null,"of":"2×1 · cualquier combinación","c":"2190 · 2189 · 2187","no":"Mango, Berry y Apple Tonic","f":"Frutal","x":"Frescas, jugosas y burbujeantes.","s":false,"col":true,"rect":true},{"id":"ohm-black","n":"Ohm Black","l":"hombre","t":"Parfum + desodorante","ml":100,"p":116,"o":260,"of":"Set −55%","c":"79886","no":"Naranja dulce, té negro y pimienta negra","f":"Herbal cítrico","x":"Presencia que no se olvida.","s":true,"col":false,"rect":false},{"id":"ohm","n":"Ohm","l":"hombre","t":"Parfum","ml":100,"p":116,"o":232,"of":"Oferta millonaria −50% · #1 hombre","c":"200","no":"Toronja rosada, salvia y cuero","f":"Herbal cítrico","x":"La esencia de la vida.","s":false,"col":false,"rect":false},{"id":"zentro","n":"Zentro","l":"hombre","t":"EDP + desodorante","ml":75,"p":112,"o":250,"of":"Set −55%","c":"79896","no":"Yuzu, cedro y haba tonka","f":"Ambarado maderoso","x":"Originalidad sin límites.","s":true,"col":false,"rect":false},{"id":"zentro-prive","n":"Zentro Privé","l":"hombre","t":"Eau de Parfum","ml":75,"p":111,"o":222,"of":"Oferta top −50%","c":"2041","no":"Azafrán, whisky bourbon y cuero","f":"Maderoso ambarado","x":"Exclusividad absoluta.","s":false,"col":false,"rect":false},{"id":"jaque","n":"Jaque","l":"hombre","t":"Parfum","ml":75,"p":144,"o":222,"of":"−35%","c":"203","no":"Azafrán, coñac y roble real","f":"Ambarado licoroso","x":"Aromas que dejan huella.","s":false,"col":false,"rect":false},{"id":"43n","n":"43°N Paralel","l":"hombre","t":"Parfum","ml":75,"p":161,"o":248,"of":"−35%","c":"205","no":"Toronja mediterránea, ciprés de Toscana y cuero","f":"Maderoso cítrico","x":"Viaje mediterráneo.","s":false,"col":false,"rect":false},{"id":"indomito","n":"Indómito Wood Essence","l":"hombre","t":"Parfum","ml":75,"p":124,"o":248,"of":"A tan solo","c":"224","no":"Pimienta Timur, oud de Arabia y santal","f":"Maderoso especiado","x":"Exclusividad fuera de lo convencional.","s":false,"col":false,"rect":false},{"id":"temptation-black","n":"Temptation Black","l":"hombre","t":"Eau de Parfum","ml":100,"p":102,"o":204,"of":"Oferta top −50% + jabón gratis","c":"2192","no":"Pimienta negra, cacao y cedro negro","f":"Herbal ambarado","x":"Despierta todas las miradas.","s":false,"col":false,"rect":false},{"id":"solo","n":"Solo Edición Limitada","l":"hombre","t":"Parfum + desodorante + jabón","ml":80,"p":113,"o":252,"of":"Set −55%","c":"81131","no":"Mandarina, jengibre y cuero","f":"Maderoso cítrico","x":"Comparte el éxito.","s":true,"col":false,"rect":false},{"id":"solo-elixir","n":"Solo Elixir","l":"hombre","t":"Parfum","ml":80,"p":102,"o":204,"of":"Oferta top −50% + desodorante gratis","c":"2213","no":"Notas balsámicas, olíbano y oud","f":"Maderoso ambarado","x":"Fuerza, misterio y seducción.","s":false,"col":false,"rect":false},{"id":"osadia-hombre","n":"Osadía Hombre","l":"hombre","t":"Eau de Parfum","ml":75,"p":124.5,"o":192,"of":"−35%","c":"207","no":"Hierbabuena, café y ébano","f":"Maderoso aromático","x":"Provocación latina.","s":false,"col":false,"rect":false},{"id":"arom","n":"Arom","l":"hombre","t":"EDP + desodorante","ml":90,"p":98,"o":220,"of":"Set −55%","c":"79892","no":"Bergamota, romero y sándalo","f":"Maderoso aromático","x":"Elegante y sofisticado.","s":true,"col":false,"rect":false},{"id":"arom-absolute","n":"Arom Absolute","l":"hombre","t":"Eau de Parfum","ml":90,"p":96,"o":192,"of":"Oferta top −50%","c":"210","no":"Limón kaffir, cardamomo y cedro rojo","f":"Maderoso especiado","x":"Estilo moderno que encanta.","s":false,"col":false,"rect":false},{"id":"dendur","n":"Dendur","l":"hombre","t":"Eau de Parfum","ml":100,"p":115,"o":192,"of":"−40%","c":"206","no":"Pimienta negra, jengibre y tabaco","f":"Ambarado especiado","x":"Para vivir sin límites.","s":false,"col":false,"rect":false},{"id":"dendur-destiny","n":"Dendur Destiny","l":"hombre","t":"Eau de Parfum","ml":100,"p":115,"o":192,"of":"−40%","c":"2201","no":"Mandarina dulce, cuero e incienso","f":"Maderoso ambarado","x":"Para vivir sin límites.","s":false,"col":false,"rect":false},{"id":"musk","n":"Musk","l":"hombre","t":"Eau de Parfum","ml":100,"p":148,"o":null,"of":"2×1 · pide 1, recibe 2","c":"216","no":"Toronja, clavo de olor y musk","f":"Ambarado especiado","x":"Puro deseo.","s":false,"col":false,"rect":false},{"id":"xool","n":"Xool / Xool Active","l":"hombre","t":"Eau de Toilette","ml":110,"p":49.5,"o":99,"of":"S/ 49.50 c/u","c":"221 · 2215","no":"Bergamota y jengibre / toronja y menta","f":"Herbal","x":"Ideal para días en movimiento.","s":false,"col":false,"rect":false}];
+const WSP=''; // número de WhatsApp con código de país, sin + ni espacios. Ej.: '51987654321'
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sol=v=>'S/ '+(Number.isInteger(v)?v:v.toFixed(2));
+const dos=p=>p.of.startsWith('2×1');
+// escena del templo: [id, izquierda %, base %, alto %, capa]
+const ESC=[['gaia-eternal',20,23,50,1],['temptation-mystic',32,23,30,2],['ohm',68,23,38,1],['solo-elixir',80,23,36,2],['ccori',50,37,40,3],['icono',10,15,26,4],['cielo-rosa',39,15,22,5],['di-que-si',61,15,22,5],['zentro-prive',91,15,34,4]];
+$('#escena').insertAdjacentHTML('beforeend',ESC.map(([id,x,b,h,z])=>{const p=D.find(q=>q.id===id);return `<a class="f" href="#p-${id}" style="left:${x}%;bottom:${b}%;height:${h}%;z-index:${z}" title="${esc(p.n)}"><img src="img/${id}.webp" alt="${esc(p.n)}"></a>`}).join(''));
+// colección
+let filtro='todos',texto='';
+function tarjeta(p){const precio=dos(p)?`<b>${sol(p.p)}</b><span>por 2</span>`:`<b>${sol(p.p)}</b>${p.o?`<s>${sol(p.o)}</s>`:''}`;
+  return `<article class="p" id="p-${p.id}"><div class="nicho${p.rect?' foto':''}"><span class="oferta">${esc(p.of)}</span><img loading="lazy" src="img/${p.id}.webp" alt="${esc(p.n)}"></div>
+  <h3>${esc(p.n)}</h3><span class="fam">${esc(p.f)}, ${esc(p.t)}${p.ml&&!p.col&&!p.s?' '+p.ml+' ml':''}</span><p class="notas">${esc(p.no)}. ${esc(p.x)}</p>
+  <div class="precio">${precio}</div><span class="cod">Código ${esc(p.c)}</span><button class="agregar" data-id="${p.id}">Agregar al pedido</button></article>`}
+function pintar(){const t=texto.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const L=D.filter(p=>(filtro==='todos'||(filtro==='mujer'&&p.l==='mujer')||(filtro==='hombre'&&p.l==='hombre')||(filtro==='sets'&&p.s)||(filtro==='colonias'&&p.col))&&(!t||(p.n+' '+p.no+' '+p.f+' '+p.t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(t)));
+  $('#grid').innerHTML=L.length?L.map(tarjeta).join(''):`<p class="vacio">No encontramos «${esc(texto)}». Prueba con otra nota, como vainilla, cuero o jazmín, o mira todos los perfumes.</p>`; marcar();}
+document.querySelectorAll('.chip[data-f]').forEach(b=>b.addEventListener('click',()=>{filtro=b.dataset.f;document.querySelectorAll('.chip[data-f]').forEach(c=>c.setAttribute('aria-pressed',c===b));pintar();if(b.id)$('#coleccion').scrollIntoView()}));
+$('#buscar').addEventListener('input',e=>{texto=e.target.value.trim();pintar()});
+document.querySelectorAll('.top nav a[href="#ella"],.top nav a[href="#el"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$(a.getAttribute('href')).click()}));
+// pedido
+let P={};try{P=JSON.parse(localStorage.getItem('atenea-pedido')||'{}')}catch(e){}
+const guardar=()=>{try{localStorage.setItem('atenea-pedido',JSON.stringify(P))}catch(e){}};
+function marcar(){document.querySelectorAll('.agregar').forEach(b=>{const n=P[b.dataset.id]||0;b.classList.toggle('ok',n>0);b.textContent=n?`En tu pedido (${n})`:'Agregar al pedido'})}
+function mensaje(){let tot=0;const l=Object.entries(P).map(([id,n])=>{const p=D.find(q=>q.id===id);tot+=p.p*n;return `• ${n} × ${p.n} (cód. ${p.c}): ${sol(p.p*n)}${dos(p)?' (2×1)':''}`});
+  return {txt:`Hola, Atenea Parfums. Quiero hacer este pedido de la Campaña 13:\n${l.join('\n')}\nTotal: ${sol(tot)}`,tot}}
+function panel(){const ids=Object.keys(P);$('#cuenta').textContent=ids.reduce((a,k)=>a+P[k],0);
+  $('#items').innerHTML=ids.length?ids.map(id=>{const p=D.find(q=>q.id===id);return `<div class="it"><img src="img/${id}.webp" alt=""><div><b>${esc(p.n)}</b><span>${sol(p.p)}${dos(p)?' por 2':''}, cód. ${esc(p.c)}</span></div><div class="cant"><button data-m="${id}" aria-label="Quitar uno">−</button><span>${P[id]}</span><button data-a="${id}" aria-label="Agregar uno">+</button></div></div>`}).join(''):'<p class="vacio">Tu pedido está vacío. Agrega un perfume desde la colección.</p>';
+  const m=mensaje();$('#total').textContent=sol(m.tot);$('#enviar').href=`https://wa.me/${WSP}?text=${encodeURIComponent(m.txt)}`;$('#enviar').style.opacity=ids.length?1:.45;guardar();marcar()}
+function sumar(id,d){P[id]=(P[id]||0)+d;if(P[id]<=0)delete P[id];panel()}
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('.agregar');if(b){sumar(b.dataset.id,1);b.animate?.([{transform:'scale(.96)'},{transform:'none'}],{duration:200})}});
+$('#items').addEventListener('click',e=>{const a=e.target.dataset.a,m=e.target.dataset.m;if(a)sumar(a,1);if(m)sumar(m,-1)});
+const abrir=v=>{$('#panel').classList.toggle('on',v);$('#capa').classList.toggle('on',v);$('#panel').setAttribute('aria-hidden',!v);if(v)$('#cerrar').focus()};
+$('#abrir').addEventListener('click',()=>abrir(true));$('#cerrar').addEventListener('click',()=>abrir(false));$('#capa').addEventListener('click',()=>abrir(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')abrir(false)});
+$('#enviar').addEventListener('click',e=>{if(!Object.keys(P).length){e.preventDefault()}});
+$('#copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(mensaje().txt);$('#copiar').textContent='Pedido copiado'}catch(e){$('#copiar').textContent='No se pudo copiar'}});
+const num=WSP?'+'+WSP.slice(0,2)+' '+WSP.slice(2).replace(/(\d{3})(?=\d)/g,'$1 '):'número por confirmar';$('#numTxt').textContent=num;$('#numTxt2').textContent=num;
+addEventListener('scroll',()=>$('#top').classList.toggle('solid',scrollY>40),{passive:true});
+pintar();panel();
+}</script>
+</body>
+</html>
