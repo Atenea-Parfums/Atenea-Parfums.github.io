@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Atenea Parfums · Sabiduría que se siente</title>
 <meta name="description" content="Atenea Parfums: perfumes Yanbal para ella y para él con los precios de la Campaña 13. Pide por WhatsApp.">
-<meta name="theme-color" content="#0a0607">
+<meta name="theme-color" content="#080808">
 <meta name="google-site-verification" content="09BlifV8l9gL14KMI0np9LjCIYM2FgwydDrXQh-QmWw" />
 <link rel="canonical" href="https://atenea-parfums.github.io/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Atenea Parfums","url":"https://atenea-parfums.github.io/","description":"Venta de perfumes Yanbal en Perú con pedidos por WhatsApp.","image":"https://atenea-parfums.github.io/img/ccori-rubi.webp","address":{"@type":"PostalAddress","addressCountry":"PE"}}</script>
@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0607'/%3E%3Cg fill='none' stroke='%23c9a45c' stroke-width='2.4'%3E%3Cpath d='M32 14c-10 0-15 8-15 18 0 12 7 20 15 20s15-8 15-20c0-10-5-18-15-18z'/%3E%3Ccircle cx='26' cy='29' r='4.5'/%3E%3Ccircle cx='38' cy='29' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Cg fill='none' stroke='%23c9a45c' stroke-width='2.4'%3E%3Cpath d='M32 14c-10 0-15 8-15 18 0 12 7 20 15 20s15-8 15-20c0-10-5-18-15-18z'/%3E%3Ccircle cx='26' cy='29' r='4.5'/%3E%3Ccircle cx='38' cy='29' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --negro:#0a0607; --carmesi:#b3122e; --magenta:#ff2d6f; --oro:#c9a45c; --gris:#9a8f8f; --blanco:#f6efe9;
-  --vidrio:rgba(18,10,12,.58); --borde:rgba(201,164,92,.3);
+  --negro:#080808; --carmesi:#1d1d1d; --magenta:#e9e1d2; --oro:#c9a45c; --gris:#9b9b9b; --blanco:#f4f1ec;
+  --vidrio:rgba(16,16,16,.6); --borde:rgba(201,164,92,.3);
   --serif:"Cormorant Garamond",Georgia,serif; --sans:Jost,system-ui,sans-serif;
   color-scheme:dark;
 }
@@ -39,15 +39,15 @@ img{display:block}
 /* —— botones —— */
 .pildora{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;border-radius:99px;font:400 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s,box-shadow .3s,border-color .3s}
 .pildora.clara{background:var(--blanco);color:var(--negro)}
-.pildora.clara:hover{background:#fff;box-shadow:0 0 34px rgba(255,45,111,.35)}
-.pildora.oscura{border:1px solid var(--borde);color:var(--blanco);background:rgba(10,6,7,.4)}
+.pildora.clara:hover{background:#fff;box-shadow:0 0 34px rgba(255,255,255,.22)}
+.pildora.oscura{border:1px solid var(--borde);color:var(--blanco);background:rgba(8,8,8,.4)}
 .pildora.oscura:hover{border-color:var(--oro)}
-.pildora.neon{background:var(--carmesi);color:#fff;box-shadow:0 0 0 1px rgba(255,45,111,.5),0 0 40px rgba(179,18,46,.55)}
-.pildora.neon:hover{background:#c8173a;box-shadow:0 0 0 1px var(--magenta),0 0 60px rgba(255,45,111,.55)}
+.pildora.neon{background:#111;color:#fff;box-shadow:0 0 0 1px var(--oro),0 0 36px rgba(201,164,92,.18)}
+.pildora.neon:hover{background:#1c1c1c;box-shadow:0 0 0 1px #e3c98d,0 0 50px rgba(201,164,92,.3)}
 
 /* —— logo y menú —— */
 .menu{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:28px;padding:12px max(4vw,16px);transition:background .4s}
-.menu.solido{background:linear-gradient(180deg,rgba(10,6,7,.94),rgba(10,6,7,.7));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.menu.solido{background:linear-gradient(180deg,rgba(8,8,8,.94),rgba(8,8,8,.7));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blanco)}
 .logo svg{width:30px;height:36px;flex:none;color:var(--oro)}
 .logo span{display:flex;flex-direction:column;align-items:center;line-height:1}
@@ -62,8 +62,24 @@ img{display:block}
 
 /* —— portada: la chica y la bruma —— */
 .portada{position:fixed;inset:0;z-index:30;overflow:hidden;background:var(--negro);will-change:opacity}
-.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) 50%;transform-origin:var(--fx,50%) 60%}
-.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent 40%,rgba(10,6,7,.55) 78%,rgba(10,6,7,.8)),linear-gradient(0deg,rgba(10,6,7,.7),transparent 30%)}
+.encuadre{position:absolute;inset:0;will-change:transform}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) 50%}
+.visor{position:absolute;inset:max(74px,10vh) max(4vw,14px) max(34px,5vh);z-index:4;pointer-events:none;color:rgba(255,255,255,.82);font:400 10px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.visor .esq{position:absolute;width:30px;height:30px;border:1px solid rgba(255,255,255,.65)}
+.esq.a{top:0;left:0;border-right:0;border-bottom:0}.esq.b{top:0;right:0;border-left:0;border-bottom:0}
+.esq.c{bottom:0;left:0;border-right:0;border-top:0}.esq.d{bottom:0;right:0;border-left:0;border-top:0}
+.visor .toma{position:absolute;top:10px;left:44px;display:flex;align-items:center;gap:8px}
+.visor .toma::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:late 1.6s ease-in-out infinite}
+.visor .toma b{font-weight:400}
+.visor .dato{position:absolute;bottom:10px;left:44px;opacity:.7}
+.visor .foco{position:absolute;left:36%;top:44%;width:74px;height:74px;margin:-37px 0 0 -37px;border:1px solid rgba(255,255,255,.75);opacity:.35}
+.flash{position:absolute;inset:0;z-index:7;background:#fff;opacity:0;pointer-events:none}
+.obt{position:absolute;inset:0;z-index:6;pointer-events:none}
+.obt i{position:absolute;left:0;right:0;height:50.5%;background:#000;transform:scaleY(0)}
+.obt i:first-child{top:0;transform-origin:top}.obt i:last-child{bottom:0;transform-origin:bottom}
+.tira{position:absolute;z-index:5;right:max(5vw,18px);bottom:max(54px,8vh);display:flex;gap:12px;pointer-events:none}
+.tira canvas{width:96px;height:auto;background:#111;border:4px solid #f4f1ec;border-bottom-width:16px;box-shadow:0 12px 30px rgba(0,0,0,.7);opacity:0}
+.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent 40%,rgba(8,8,8,.55) 78%,rgba(8,8,8,.8)),linear-gradient(0deg,rgba(8,8,8,.7),transparent 30%)}
 .humo{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 .portada-in{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:90px max(6vw,16px) 40px max(58vw,16px);max-width:none}
 .portada h1{font-size:clamp(56px,7.4vw,128px);font-weight:400}
@@ -77,8 +93,10 @@ img{display:block}
 @keyframes baja{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 @keyframes late{0%,100%{opacity:.6;transform:scale(.93)}50%{opacity:1;transform:scale(1.05)}}
 @media(max-width:760px){
-  .portada::after{background:linear-gradient(0deg,rgba(10,6,7,.95) 8%,rgba(10,6,7,.6) 38%,transparent 62%)}
+  .portada::after{background:linear-gradient(0deg,rgba(8,8,8,.95) 8%,rgba(8,8,8,.6) 38%,transparent 62%)}
   .portada{--fx:42%}
+  .visor{inset:66px 12px 24px}.visor .dato{display:none}.visor .foco{left:50%;top:40%}
+  .tira{flex-direction:column;right:22px;top:104px;bottom:auto;gap:8px}.tira canvas{width:52px;border-width:3px;border-bottom-width:9px}
   .portada-in{justify-content:flex-end;padding:78px 16px 76px}
   .portada h1{font-size:clamp(46px,13.5vw,72px)}
   .portada p{margin:12px 0 20px;font-size:15px}
@@ -86,7 +104,7 @@ img{display:block}
 }
 
 /* —— destacados (escena) —— */
-.destacados{position:relative;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 40% at 50% 62%,rgba(179,18,46,.12),transparent 70%),var(--negro)}
+.destacados{position:relative;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 40% at 50% 62%,rgba(255,255,255,.05),transparent 70%),var(--negro)}
 .dest-titulo{position:absolute;z-index:6;left:max(6vw,16px);top:clamp(84px,13vh,130px);pointer-events:none}
 .dest-titulo h2{font-size:clamp(42px,6vw,88px)}
 .dest-titulo p{margin:10px 0 0;font-size:14px;max-width:300px}
@@ -100,7 +118,7 @@ img{display:block}
 .mov{display:block;position:relative;height:100%;transform-origin:50% 100%;will-change:transform,filter}
 .frasco img.f{height:100%;width:auto;position:relative;z-index:2}
 .frasco img.r{position:absolute;left:0;top:100%;height:100%;width:auto;transform:scaleY(-1);opacity:.3;z-index:1;-webkit-mask-image:linear-gradient(0deg,#000 0%,transparent 42%);mask-image:linear-gradient(0deg,#000 0%,transparent 42%);pointer-events:none}
-.brillo{position:absolute;left:50%;top:55%;width:200%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,45,111,.36),rgba(179,18,46,.15) 55%,transparent);z-index:0;animation:late 4s ease-in-out infinite;pointer-events:none}
+.brillo{position:absolute;left:50%;top:55%;width:200%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,255,255,.16),rgba(255,255,255,.05) 55%,transparent);z-index:0;animation:late 4s ease-in-out infinite;pointer-events:none}
 .t-pos{position:absolute;z-index:8;right:max(6vw,16px);top:50%;translate:0 -50%;width:min(410px,40vw);pointer-events:none}
 .t-pos .tarjeta{pointer-events:auto}
 .tarjeta{position:relative;padding:28px 28px 24px;border-radius:18px;background:var(--vidrio);border:1px solid var(--borde);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.04);opacity:0;visibility:hidden}
@@ -108,14 +126,14 @@ img{display:block}
 .t-num i{font-style:normal;color:var(--gris)}
 .tarjeta h3{font-size:clamp(34px,3.2vw,46px);margin:14px 0 6px}
 .t-fam{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro)}
-.t-notas{margin:12px 0 0;font-size:14.5px;color:#c9bebe}
+.t-notas{margin:12px 0 0;font-size:14.5px;color:#c4c4c4}
 .t-desc{margin:10px 0 0;font-size:14px;display:none}
 .tarjeta.abierta .t-desc{display:block}
 .t-precio{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 16px;padding-top:16px;border-top:1px solid rgba(201,164,92,.18)}
 .t-precio b{font:500 34px/1 var(--serif);color:var(--oro)}
 .t-precio span:not(.oferta){font-size:14px;color:var(--oro)}
 .t-precio s{font-size:14px}
-.oferta{display:inline-block;font:400 11px/1 var(--sans);letter-spacing:.08em;color:#fff;background:linear-gradient(90deg,var(--carmesi),#d11c4d);padding:6px 10px;border-radius:99px;white-space:nowrap}
+.oferta{display:inline-block;font:400 11px/1 var(--sans);letter-spacing:.08em;color:#0b0b0b;background:linear-gradient(90deg,var(--oro),#e3c98d);padding:6px 10px;border-radius:99px;white-space:nowrap}
 .cantidad{display:inline-flex;align-items:center;border:1px solid var(--borde);border-radius:99px;height:44px}
 .cantidad button{width:44px;height:44px;font-size:18px;color:var(--blanco)}
 .cantidad span{min-width:22px;text-align:center;color:var(--blanco);font-weight:400}
@@ -138,7 +156,7 @@ img{display:block}
 .lista-dest{display:none}
 .quieto .portada{position:relative;height:100svh}
 .quieto .destacados{height:auto;overflow:visible;padding:110px max(5vw,16px) 40px}
-.quieto .camara,.quieto .humo,.quieto #tarjetas{display:none}
+.quieto .camara,.quieto .humo,.quieto #tarjetas,.quieto .flash,.quieto .obt,.quieto .tira{display:none}
 .quieto .dest-titulo{position:static;margin-bottom:30px}
 .quieto .lista-dest{display:grid;gap:30px;max-width:900px;margin:0 auto}
 .lista-dest .item{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:center}
@@ -154,17 +172,17 @@ img{display:block}
 .respiro h2{font-size:clamp(46px,6.4vw,92px)}
 .respiro p{margin:16px 0 0}
 .filtros{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1200px;margin:0 auto 18px}
-.chip{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid rgba(154,143,143,.28);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);transition:color .3s,border-color .3s,background .3s}
+.chip{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid rgba(154,154,154,.28);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);transition:color .3s,border-color .3s,background .3s}
 .chip:hover{color:var(--blanco);border-color:var(--borde)}
 .chip[aria-pressed=true]{color:var(--negro);background:var(--blanco);border-color:var(--blanco)}
-.buscar{display:block;width:min(460px,100%);margin:0 auto 56px;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid rgba(154,143,143,.28);background:rgba(255,255,255,.02);color:var(--blanco);font:300 16px var(--sans);text-align:center}
-.buscar::placeholder{color:#6f6565}
+.buscar{display:block;width:min(460px,100%);margin:0 auto 56px;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid rgba(154,154,154,.28);background:rgba(255,255,255,.02);color:var(--blanco);font:300 16px var(--sans);text-align:center}
+.buscar::placeholder{color:#6b6b6b}
 .buscar:focus{outline:0;border-color:var(--oro)}
 .grilla{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 26px;max-width:1280px;margin:0 auto}
 .carta{display:flex;flex-direction:column;opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .carta.vis{opacity:1;transform:none}
-.vitrina{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#120a0c,#0b0708);border:1px solid rgba(201,164,92,.1)}
-.vitrina .glow{position:absolute;left:50%;top:46%;width:86%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,45,111,.3),rgba(179,18,46,.12) 60%,transparent);opacity:.6;transition:opacity .5s,transform .5s}
+.vitrina{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#141414,#0b0b0b);border:1px solid rgba(201,164,92,.1)}
+.vitrina .glow{position:absolute;left:50%;top:46%;width:86%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,255,255,.14),rgba(255,255,255,.04) 60%,transparent);opacity:.6;transition:opacity .5s,transform .5s}
 .pedestal{position:absolute;left:17%;right:17%;bottom:7%;height:10%;border-radius:0 0 50% 50%/0 0 30% 30%;background:var(--marmol,#130b0d) center/cover;box-shadow:0 18px 24px -12px rgba(0,0,0,.95)}
 .pedestal::before{content:"";position:absolute;left:0;right:0;top:0;height:46%;translate:0 -50%;border-radius:50%;background:var(--marmol,#1b1012) 30% 20%/cover;filter:brightness(1.5);box-shadow:inset 0 0 0 1px rgba(201,164,92,.3)}
 .vitrina img.f{position:absolute;left:50%;bottom:15%;height:63%;width:auto;max-width:78%;object-fit:contain;object-position:bottom;translate:-50% 0;filter:drop-shadow(0 16px 14px rgba(0,0,0,.7));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -181,18 +199,18 @@ img{display:block}
 .c-precio b{font:500 25px/1 var(--serif);color:var(--oro)}
 .c-precio span{font-size:13px;color:var(--oro)}
 .c-precio s{font-size:13px}
-.c-cod{display:block;font-size:12px;margin:6px 0 14px;color:#6f6565}
+.c-cod{display:block;font-size:12px;margin:6px 0 14px;color:#6b6b6b}
 .carta .pildora{min-height:44px;font-size:11.5px;width:100%;padding:0 12px}
 .vacio{grid-column:1/-1;text-align:center;padding:40px 0}
 @media(max-width:1000px){.grilla{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.grilla{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 12px}.carta h3{font-size:21px}.c-notas{font-size:13px}.c-precio b{font-size:21px}.carta .pildora{padding:0 8px;letter-spacing:.08em;font-size:10.5px}.vitrina .oferta{font-size:9.5px;top:8px;left:8px;padding:5px 8px}.coleccion{padding-top:16vh}.chip{padding:0 15px;font-size:11px}}
 
 /* —— cierre —— */
-.cierre{position:relative;z-index:2;text-align:center;padding:120px max(5vw,16px) 90px;background:radial-gradient(60% 50% at 50% 60%,rgba(179,18,46,.16),transparent 70%),var(--negro);overflow:hidden}
+.cierre{position:relative;z-index:2;text-align:center;padding:120px max(5vw,16px) 90px;background:radial-gradient(60% 50% at 50% 60%,rgba(255,255,255,.05),transparent 70%),var(--negro);overflow:hidden}
 .cierre h2{font-size:clamp(42px,6vw,86px)}
 .cierre>p{max-width:440px;margin:18px auto 0}
 .fila{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(14px,4vw,64px);height:clamp(140px,22vw,280px);margin:64px auto 0;max-width:1000px}
-.fila::after{content:"";position:absolute;left:-12%;right:-12%;top:100%;height:130px;background:var(--marmol,#120a0c) center/cover;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent)}
+.fila::after{content:"";position:absolute;left:-12%;right:-12%;top:100%;height:130px;background:var(--marmol,#121212) center/cover;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent)}
 .fila a{position:relative;z-index:1;height:84%;display:block;transition:transform .5s}
 .fila a:nth-child(3){height:100%}
 .fila a:hover{transform:translateY(-6px)}
@@ -210,9 +228,9 @@ img{display:block}
 @media(max-width:700px){.pie{grid-template-columns:1fr}.cierre .pildora{margin-top:110px;padding:0 30px}}
 
 /* —— panel del pedido —— */
-.capa{position:fixed;inset:0;z-index:60;background:rgba(5,2,3,.6);opacity:0;pointer-events:none;transition:opacity .35s}
+.capa{position:fixed;inset:0;z-index:60;background:rgba(4,4,4,.6);opacity:0;pointer-events:none;transition:opacity .35s}
 .capa.on{opacity:1;pointer-events:auto}
-.panel{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(440px,100%);display:flex;flex-direction:column;padding:26px 24px max(24px,env(safe-area-inset-bottom));background:rgba(14,8,10,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-left:1px solid var(--borde);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;visibility:hidden}
+.panel{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(440px,100%);display:flex;flex-direction:column;padding:26px 24px max(24px,env(safe-area-inset-bottom));background:rgba(14,14,14,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-left:1px solid var(--borde);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;visibility:hidden}
 .panel.on{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .panel h2{font-size:38px}
 .cerrar{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:99px;border:1px solid var(--borde);font-size:20px;color:var(--blanco)}
@@ -254,8 +272,19 @@ img{display:block}
 </header>
 
 <section class="portada" id="portada">
-  <img class="foto" id="foto" src="img/portada-chica.webp" alt="Una mujer se perfuma el cuello en la noche, bajo luz carmesí" fetchpriority="high">
-  <canvas class="humo" id="humo" aria-hidden="true"></canvas>
+  <div class="encuadre" id="encuadre">
+    <img class="foto" id="foto" src="img/portada-chica.webp" alt="Sesión de fotos en blanco y negro: una mujer se perfuma el cuello" fetchpriority="high">
+    <canvas class="humo" id="humo" aria-hidden="true"></canvas>
+  </div>
+  <div class="visor" aria-hidden="true">
+    <i class="esq a"></i><i class="esq b"></i><i class="esq c"></i><i class="esq d"></i>
+    <span class="toma"><b id="toma">Toma 01</b></span>
+    <span class="dato">f/1.8 · 1/250 s · ISO 200</span>
+    <i class="foco"></i>
+  </div>
+  <div class="tira" id="tira" aria-hidden="true"><canvas></canvas><canvas></canvas><canvas></canvas></div>
+  <div class="obt" aria-hidden="true"><i></i><i></i></div>
+  <div class="flash" id="flash" aria-hidden="true"></div>
   <div class="portada-in">
     <div>
       <span class="eyebrow">Sabiduría que se siente</span>
@@ -273,8 +302,8 @@ img{display:block}
     <canvas class="mesa" id="mesa" aria-hidden="true"></canvas>
     <div class="anillo" aria-hidden="true"><svg viewBox="0 0 1000 200" preserveAspectRatio="none">
       <defs><filter id="neon" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>
-      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#ff2d6f" stroke-width="6" opacity=".5" filter="url(#neon)"/>
-      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#ff6b94" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#c9a45c" stroke-width="6" opacity=".35" filter="url(#neon)"/>
+      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#e3c98d" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
     </svg></div>
     <div id="frascos"></div>
   </div>
@@ -339,15 +368,16 @@ let D = [], P = {};
 try { P = JSON.parse(localStorage.getItem('atenea-pedido') || '{}') || {}; } catch (e) { P = {}; }
 const guardar = () => { try { localStorage.setItem('atenea-pedido', JSON.stringify(P)); } catch (e) {} };
 
-/* ——— Mármol negro con vetas rojas (canvas) ——— */
+/* ——— Mármol negro con vetas blancas (canvas) ——— */
 function azar(seed){ return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const gris = v => `${v|0},${v|0},${v|0}`;
 function marmol(cv, w, h, seed){
   const r = azar(seed), x = cv.getContext('2d');
   cv.width = w; cv.height = h;
-  x.fillStyle = '#0c0708'; x.fillRect(0, 0, w, h);
+  x.fillStyle = '#0a0a0a'; x.fillRect(0, 0, w, h);
   for (let i = 0; i < 26; i++) {
     const g = x.createRadialGradient(r()*w, r()*h, 0, r()*w, r()*h, (0.1 + r()*0.4) * w);
-    g.addColorStop(0, `rgba(${40 + r()*30 | 0},${18 + r()*10 | 0},${22 + r()*10 | 0},${0.18 + r()*0.2})`); g.addColorStop(1, 'rgba(0,0,0,0)');
+    g.addColorStop(0, `rgba(${gris(40 + r()*30, r(), r())},${0.18 + r()*0.2})`); g.addColorStop(1, 'rgba(0,0,0,0)');
     x.fillStyle = g; x.fillRect(0, 0, w, h);
   }
   const k = w / 900;
@@ -363,55 +393,55 @@ function marmol(cv, w, h, seed){
     }
     x.strokeStyle = color.replace('A', alfa); x.lineWidth = ancho * k; x.lineCap = 'round'; x.stroke(); x.restore();
   };
-  for (let i = 0; i < 7; i++) veta(10 + r()*16, 0.10, 'rgba(179,18,46,A)', 14);
-  for (let i = 0; i < 16; i++) veta(0.8 + r()*2.2, (0.35 + r()*0.4).toFixed(2), 'rgba(179,18,46,A)', 0.6);
-  for (let i = 0; i < 10; i++) veta(0.5 + r()*0.8, (0.22 + r()*0.3).toFixed(2), 'rgba(255,90,130,A)', 0);
-  for (let i = 0; i < 8; i++) veta(0.4, 0.08, 'rgba(230,210,200,A)', 0);
+  for (let i = 0; i < 7; i++) veta(10 + r()*16, 0.06, 'rgba(200,200,200,A)', 14);
+  for (let i = 0; i < 16; i++) veta(0.8 + r()*2.2, (0.35 + r()*0.4).toFixed(2), 'rgba(150,150,150,A)', 0.6);
+  for (let i = 0; i < 10; i++) veta(0.5 + r()*0.8, (0.22 + r()*0.3).toFixed(2), 'rgba(225,225,225,A)', 0);
+  for (let i = 0; i < 8; i++) veta(0.4, 0.08, 'rgba(201,164,92,A)', 0);
   const luz = x.createLinearGradient(0, 0, 0, h); luz.addColorStop(0, 'rgba(255,255,255,0.05)'); luz.addColorStop(0.5, 'rgba(0,0,0,0)'); luz.addColorStop(1, 'rgba(0,0,0,0.35)');
   x.fillStyle = luz; x.fillRect(0, 0, w, h);
 }
 { const c = document.createElement('canvas'); marmol(c, 900, 420, 21); document.documentElement.style.setProperty('--marmol', `url(${c.toDataURL('image/jpeg', 0.85)})`); }
 function pintarMesa(){ const c = $('#mesa'), b = c.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2); if (!b.width) return; marmol(c, Math.min(3600, b.width*dpr | 0), Math.min(1600, b.height*dpr | 0), 7); }
 
-/* ——— Bruma del perfume (canvas): sale de la boquilla y crece al bajar ——— */
+/* ——— Bruma del perfume (canvas): sale del frasco hacia su cuello ——— */
 // Dónde está la boquilla del frasco en la foto (0 a 1), hacia dónde sale el rocío (grados) y dónde cae (su cuello)
 const BOQUILLA = { x: 0.463, y: 0.66, ang: -104, cuello: { x: 0.44, y: 0.47 } };
 function bruma(){
   const c = $('#humo'), x = c.getContext('2d'), foto = $('#foto');
-  let w, h, k, vivo = true, meta = 0, e = 0, salen = 0;
+  let w, h, k, dpr = 1, vivo = true, roc = 0, meta = 0, e = 0, salen = 0;
   const sprite = document.createElement('canvas'); sprite.width = sprite.height = 128;
-  { const s = sprite.getContext('2d'), g = s.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(255,70,125,0.5)'); g.addColorStop(0.45,'rgba(200,25,70,0.2)'); g.addColorStop(1,'rgba(0,0,0,0)'); s.fillStyle = g; s.fillRect(0,0,128,128); }
-  const medir = () => { const dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; k = Math.min(w, h) / 900; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
+  { const s = sprite.getContext('2d'), g = s.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(235,235,235,0.3)'); g.addColorStop(0.5,'rgba(190,190,190,0.1)'); g.addColorStop(1,'rgba(0,0,0,0)'); s.fillStyle = g; s.fillRect(0,0,128,128); }
+  const medir = () => { dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; k = Math.min(w, h) / 900; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
   medir(); addEventListener('resize', medir);
-  // la foto va en "cover": calculamos dónde cae la boquilla en la pantalla
-  const punto = (px, py) => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
-    return { x: (w - iw*S) * fx + px*iw*S, y: (h - ih*S) / 2 + py*ih*S, S }; };
+  // la foto va en "cover": así pasamos de un punto de la foto a la pantalla
+  const cubre = () => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
+    return { S, ox: (w - iw*S) * fx, oy: (h - ih*S) / 2 }; };
+  const punto = (px, py) => { const { S, ox, oy } = cubre(), iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9; return { x: ox + px*iw*S, y: oy + py*ih*S, S }; };
   const boca = () => punto(BOQUILLA.x, BOQUILLA.y), cuello = () => punto(BOQUILLA.cuello.x, BOQUILLA.cuello.y);
   const tope = celu() ? 150 : 280, parts = [];
-  const soltar = () => { const b = boca(), abre = 0.35 + e*2.6, a = BOQUILLA.ang*Math.PI/180 + (Math.random() - 0.5)*abre, v = (3.5 + Math.random()*3) * (1 + e*1.5) * b.S * 1.6;
+  const soltar = () => { const b = boca(), abre = 0.5 + e*3, a = BOQUILLA.ang*Math.PI/180 + (Math.random() - 0.5)*abre, v = (3.5 + Math.random()*3) * (1 + e*1.5) * b.S * 1.6;
     parts.push({ x: b.x, y: b.y, vx: Math.cos(a)*v, vy: Math.sin(a)*v, r: (6 + Math.random()*10)*k, vida: 1, baja: 1/(110 + Math.random()*120) }); };
   const paso = () => {
     if (vivo) {
       e += (meta - e) * 0.08;
       x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1; x.clearRect(0, 0, w, h);
-      // velo carmesí que se abre desde la boquilla hasta cubrir la pantalla
+      // velo de humo que crece desde su cuello hasta cubrir la pantalla
       if (e > 0.01) { const b = cuello(), R = Math.hypot(w, h) * (0.15 + e*1.4), g = x.createRadialGradient(b.x, b.y, 0, b.x, b.y, R);
-        g.addColorStop(0, `rgba(150,16,46,${0.75*e})`); g.addColorStop(0.55, `rgba(70,6,20,${0.7*e})`); g.addColorStop(1, 'rgba(10,6,7,0)');
+        g.addColorStop(0, `rgba(60,60,60,${0.5*e})`); g.addColorStop(0.5, `rgba(22,22,22,${0.75*e})`); g.addColorStop(1, `rgba(8,8,8,${0.3*e})`);
         x.fillStyle = g; x.fillRect(0, 0, w, h); }
-      const t = performance.now() / 1000, rafaga = (t % 2.6) < 0.35;   // pequeñas rociadas cada 2,6 s
-      salen += (rafaga ? 3 : 0.15) + e*2.5;
+      salen += roc*3.5 + e*1.2;
       while (salen >= 1) { salen--; if (parts.length < tope) soltar(); }
       x.globalCompositeOperation = 'screen';
       for (let i = parts.length - 1; i >= 0; i--) { const p = parts[i];
-        p.x += p.vx; p.y += p.vy; p.vx *= 0.955; p.vy = p.vy*0.955 - 0.025*k; p.r += (0.6 + e*4.5)*k; p.vida -= p.baja;
+        p.x += p.vx; p.y += p.vy; p.vx *= 0.972; p.vy = p.vy*0.972 - 0.02*k; p.r += (0.6 + e*4.5)*k; p.vida -= p.baja;
         if (p.vida <= 0) { parts.splice(i, 1); continue; }
-        x.globalAlpha = Math.min(1, p.vida*1.6) * (0.22 - e*0.13);
+        x.globalAlpha = Math.min(1, p.vida*1.6) * (0.12 - e*0.07);
         x.drawImage(sprite, p.x - p.r, p.y - p.r, p.r*2, p.r*2); }
     }
     requestAnimationFrame(paso);
   };
   paso();
-  return { activa: v => { vivo = v; }, abrir: v => { meta = v; } };
+  return { activa: v => { vivo = v; }, poner: (r, ex) => { roc = r; meta = ex; }, punto, cubre, lienzo: c, escala: () => dpr };
 }
 
 /* ——— Tarjetas ——— */
@@ -530,8 +560,8 @@ function escena(F){
 
   const U = 0.42; // pantallas de scroll por cada unidad de la animación
   const tl = gsap.timeline({ defaults: { ease: 'power2.inOut' } });
-  tl.to({}, { duration: 2.2 / U });                                      // mientras dura la primera escena (la chica y la bruma)
-  tl.fromTo('#camara', { scale: .9 }, { scale: 1, duration: 1.4 }, 2.2 / U - 1.6);   // la cámara se acerca poco a poco
+  tl.to({}, { duration: 3 / U });                                        // mientras dura la primera escena (la sesión de fotos)
+  tl.fromTo('#camara', { scale: .9 }, { scale: 1, duration: 1.4 }, 3 / U - 1.6);   // la cámara se acerca poco a poco
   F.forEach((p, i) => {
     const el = frasco(p.id), otros = $$('.mov').filter(f => f !== el), card = $(`.tarjeta[data-i="${i}"]`), f = () => foco(p.id);
     tl.addLabel('p' + i)
@@ -559,22 +589,62 @@ function portada(){
     return `<em>${partir(n)}</em>`; }).join('');
   h1.innerHTML = partir(h1);
   if (quieto) return;
-  const humo = bruma(), LARGO = 2.2; // pantallas de scroll que dura la primera escena
+  const humo = bruma(), enc = $('#encuadre'), foto = $('#foto'), minis = $$('#tira canvas');
   gsap.from('#titulo .l', { opacity: 0, yPercent: 60, duration: 1, stagger: .045, ease: 'power3.out', delay: .2 });
-  gsap.from('#foto', { opacity: 0, scale: 1.08, duration: 2.2, ease: 'power2.out' });
-  gsap.from('.portada .eyebrow, .portada p, .portada .pildora, .bajar', { opacity: 0, y: 16, duration: 1, stagger: .12, delay: 1.1, ease: 'power2.out' });
-  // al bajar: la bruma crece, la foto se acerca, el texto se va y la escena se disuelve en el humo
-  const t = gsap.timeline({ defaults: { ease: 'none' } });
-  t.to({}, { duration: 1.5, onUpdate(){ humo.abrir(this.progress()); } }, 0)
-   .to('#foto', { scale: 1.14, duration: 1.5 }, 0)
-   .to('.portada-in', { opacity: 0, y: -50, duration: .7 }, 0)
-   .to('.bajar', { opacity: 0, duration: .2 }, 0)
-   .to('#portada', { opacity: 0, duration: .7 }, 1.5);
-  ScrollTrigger.create({ animation: t, start: 0, end: () => innerHeight * LARGO, scrub: true,
-    onUpdate: s => { humo.activa(s.progress < 0.999); $('#portada').style.visibility = s.progress >= 0.999 ? 'hidden' : ''; } });
+  gsap.from(foto, { opacity: 0, scale: 1.08, duration: 2.2, ease: 'power2.out' });
+  gsap.from('.portada .eyebrow, .portada p, .portada .pildora, .bajar, .visor', { opacity: 0, y: 16, duration: 1, stagger: .12, delay: 1.1, ease: 'power2.out' });
+  // flash suave de vez en cuando mientras está arriba, como en una sesión de fotos
+  const flashSuave = () => gsap.fromTo('#flash', { opacity: 0 }, { opacity: .32, duration: .05, yoyo: true, repeat: 1, repeatDelay: .02, ease: 'none', onComplete: () => gsap.set('#flash', { opacity: 0 }) });
+  gsap.delayedCall(.9, flashSuave);
+  setInterval(() => { if (scrollY < 5 && !document.hidden) flashSuave(); }, 4200);
+
+  // encuadres de la cámara: un punto de la foto (0 a 1), zoom y dónde queda en pantalla [PC, celular]
+  const toma = (px, py, z, tx, ty) => () => { const W = innerWidth, H = innerHeight, p = humo.punto(px, py), X = (celu() ? tx[1] : tx[0]) * W, Y = (celu() ? ty[1] : ty[0]) * H;
+    return { x: X - (W/2 + (p.x - W/2)*z), y: Y - (H/2 + (p.y - H/2)*z), scale: z }; };
+  const CARA = toma(0.44, 0.22, 1.75, [0.36, 0.5], [0.45, 0.36]), FRASCO = toma(0.45, 0.56, 1.5, [0.38, 0.5], [0.5, 0.44]), TODO = toma(0.5, 0.5, 1.06, [0.5, 0.5], [0.5, 0.5]);
+  const LARGO = 3, DISPAROS = [0.62, 1.4, 2.2], st = { roc: 0, exp: 0 };
+  const tl = gsap.timeline({ defaults: { ease: 'none' }, onUpdate: () => humo.poner(st.roc, st.exp) });
+  const mover = (t, f, d) => tl.to(enc, { x: () => f().x, y: () => f().y, scale: () => f().scale, duration: d, ease: 'power2.inOut' }, t);
+  const disparo = t => tl.fromTo('.foco', { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: .12, ease: 'power2.out' }, t - .16)
+    .fromTo('.obt i', { scaleY: 0 }, { scaleY: 1, duration: .03, ease: 'power2.in' }, t)
+    .to('.obt i', { scaleY: 0, duration: .05, ease: 'power2.out' }, t + .03)
+    .fromTo('#flash', { opacity: 0 }, { opacity: .92, duration: .02, ease: 'none' }, t + .03)
+    .to('#flash', { opacity: 0, duration: .09, ease: 'power2.out' }, t + .05)
+    .to('.foco', { opacity: .35, duration: .1 }, t + .12);
+
+  // la sesión completa, guiada por el scroll (1 unidad = 1 pantalla)
+  tl.to('.portada-in', { opacity: 0, y: -50, duration: .35 }, 0)
+    .to('.bajar', { opacity: 0, duration: .15 }, 0);
+  mover(0.1, CARA, 0.45);    disparo(DISPAROS[0]);                       // foto 1: su cara
+  mover(0.75, FRASCO, 0.4);                                              // la cámara baja al frasco
+  tl.to(st, { roc: 1, exp: .3, duration: .15 }, 1.15)                    // ella se echa el perfume
+    .to(st, { roc: 0, duration: .15 }, 1.6);
+  disparo(DISPAROS[1]);                                                  // foto 2: el rocío en su cuello
+  mover(1.75, TODO, 0.6);
+  tl.to(st, { exp: 1, duration: .8 }, 1.7);                              // la bruma la envuelve
+  disparo(DISPAROS[2]);                                                  // foto 3: toda la escena
+  tl.to('#portada', { opacity: 0, duration: .55 }, 2.45)
+    .to({}, { duration: .01 }, LARGO - .01);
+
+  // cada flash "revela" una foto en la tira (copia lo que se ve en ese momento)
+  let hechas = 0;
+  const capturar = i => { const cv = minis[i], W = innerWidth, H = innerHeight, z = gsap.getProperty(enc, 'scale'), ex = gsap.getProperty(enc, 'x'), ey = gsap.getProperty(enc, 'y');
+    const Lx = W/2 + (-ex - W/2)/z, Ly = H/2 + (-ey - H/2)/z, Lw = W/z, Lh = H/z, { S, ox, oy } = humo.cubre(), d = humo.escala();
+    cv.width = 200; cv.height = Math.round(200 * H / W); const c = cv.getContext('2d');
+    c.fillStyle = '#111'; c.fillRect(0, 0, cv.width, cv.height);
+    try { c.drawImage(foto, (Lx - ox)/S, (Ly - oy)/S, Lw/S, Lh/S, 0, 0, cv.width, cv.height);
+          c.globalCompositeOperation = 'screen'; c.drawImage(humo.lienzo, Lx*d, Ly*d, Lw*d, Lh*d, 0, 0, cv.width, cv.height); } catch (err) {}
+    gsap.fromTo(cv, { opacity: 0, y: -40, rotation: (i - 1) * 4 }, { opacity: 1, y: 0, rotation: (i - 1) * 3, duration: .7, ease: 'power3.out' }); };
+  ScrollTrigger.create({ animation: tl, start: 0, end: () => innerHeight * LARGO, scrub: true,
+    onUpdate: s => {
+      const t = s.progress * LARGO, n = DISPAROS.filter(d => t > d + .06).length;
+      if (n > hechas) for (let i = hechas; i < n; i++) capturar(i);
+      if (n < hechas) for (let i = n; i < hechas; i++) gsap.to(minis[i], { opacity: 0, y: -20, duration: .3 });
+      if (n !== hechas) { hechas = n; $('#toma').textContent = 'Toma ' + String(Math.min(n + 1, 3)).padStart(2, '0'); }
+      humo.activa(s.progress < 0.999); $('#portada').style.visibility = s.progress >= 0.999 ? 'hidden' : ''; } });
 }
-addEventListener('scroll', () => $('#menu').classList.toggle('solido', scrollY > innerHeight * 2), { passive: true });
-$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 2.25, behavior: 'smooth' }); });
+addEventListener('scroll', () => $('#menu').classList.toggle('solido', scrollY > innerHeight * 2.8), { passive: true });
+$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 3.05, behavior: 'smooth' }); });
 $('#ir-arriba').addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 $$('a[href="#coleccion"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('#coleccion').scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' }); }));
 
