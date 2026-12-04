@@ -60,31 +60,28 @@ img{display:block}
 .menu nav button:hover{border-color:var(--magenta)}
 @media(max-width:640px){.menu nav a{display:none}.logo b{font-size:17px}.menu nav button{padding:0 14px;font-size:11px;letter-spacing:.14em}}
 
-/* —— portada —— */
-.portada{position:fixed;inset:0;z-index:30;overflow:hidden;background:radial-gradient(70% 60% at 72% 40%,#2a0810 0%,#120507 45%,var(--negro) 75%);will-change:transform}
-.humo{position:absolute;inset:0;width:100%;height:100%}
-.haz{position:absolute;top:-10%;right:10%;width:36vw;height:120%;background:linear-gradient(180deg,rgba(255,45,111,.42),rgba(179,18,46,.18) 45%,transparent 85%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);filter:blur(22px);mix-blend-mode:screen;animation:haz 6s ease-in-out infinite}
-@keyframes haz{50%{opacity:.7}}
-.portada-in{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;padding:90px max(6vw,16px) 40px;max-width:1500px;margin:0 auto}
-.portada h1{font-size:clamp(56px,8.6vw,146px);font-weight:400}
+/* —— portada: la chica y la bruma —— */
+.portada{position:fixed;inset:0;z-index:30;overflow:hidden;background:var(--negro);will-change:opacity}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) 50%;transform-origin:var(--fx,50%) 60%}
+.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent 40%,rgba(10,6,7,.55) 78%,rgba(10,6,7,.8)),linear-gradient(0deg,rgba(10,6,7,.7),transparent 30%)}
+.humo{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.portada-in{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:90px max(6vw,16px) 40px max(58vw,16px);max-width:none}
+.portada h1{font-size:clamp(56px,7.4vw,128px);font-weight:400}
 .portada h1 .pal{display:inline-block;white-space:nowrap}
 .portada h1 .l{display:inline-block}
-.portada p{max-width:380px;margin:22px 0 34px;font-size:16px}
+.portada p{max-width:360px;margin:22px 0 34px;font-size:16px}
 .eyebrow{display:flex;align-items:center;gap:14px;font:400 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--oro);margin-bottom:26px}
 .eyebrow::before{content:"";width:38px;height:1px;background:var(--oro)}
-.frasco-portada{position:relative;justify-self:center;height:min(64vh,600px);display:flex;align-items:flex-end}
-.frasco-portada img{height:100%;width:auto;position:relative;z-index:2;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
-.frasco-portada::before{content:"";position:absolute;left:50%;top:52%;width:120%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,45,111,.45),rgba(179,18,46,.2) 55%,transparent);filter:blur(10px);z-index:1;animation:late 4s ease-in-out infinite}
 .bajar{position:absolute;left:50%;bottom:22px;z-index:3;translate:-50% 0;font-size:10px;letter-spacing:.3em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px}
 .bajar::after{content:"";width:1px;height:40px;background:linear-gradient(var(--oro),transparent);transform-origin:top;animation:baja 2.2s ease-in-out infinite}
 @keyframes baja{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 @keyframes late{0%,100%{opacity:.6;transform:scale(.93)}50%{opacity:1;transform:scale(1.05)}}
 @media(max-width:760px){
-  .portada-in{grid-template-columns:1fr;align-content:center;gap:14px;padding-top:78px;padding-bottom:70px}
-  .frasco-portada{order:-1;height:34svh;justify-self:center}
+  .portada::after{background:linear-gradient(0deg,rgba(10,6,7,.95) 8%,rgba(10,6,7,.6) 38%,transparent 62%)}
+  .portada{--fx:42%}
+  .portada-in{justify-content:flex-end;padding:78px 16px 76px}
   .portada h1{font-size:clamp(46px,13.5vw,72px)}
-  .portada p{margin:14px 0 22px;font-size:15px}
-  .haz{right:auto;left:50%;translate:-50% 0;width:90vw;height:65%}
+  .portada p{margin:12px 0 20px;font-size:15px}
   .eyebrow{margin-bottom:14px}
 }
 
@@ -257,8 +254,8 @@ img{display:block}
 </header>
 
 <section class="portada" id="portada">
+  <img class="foto" id="foto" src="img/portada-chica.webp" alt="Una mujer se perfuma el cuello en la noche, bajo luz carmesí" fetchpriority="high">
   <canvas class="humo" id="humo" aria-hidden="true"></canvas>
-  <div class="haz" aria-hidden="true"></div>
   <div class="portada-in">
     <div>
       <span class="eyebrow">Sabiduría que se siente</span>
@@ -266,7 +263,6 @@ img{display:block}
       <p>Perfumes que se quedan cuando todo lo demás se va.</p>
       <a class="pildora clara" href="#coleccion">Ver la colección</a>
     </div>
-    <a class="frasco-portada" id="frasco-portada" href="#coleccion" aria-label="Ccori Rubí, ver la colección"><img src="img/ccori-rubi.webp" alt="Frasco de Ccori Rubí" fetchpriority="high"></a>
   </div>
   <span class="bajar" aria-hidden="true">Desliza</span>
 </section>
@@ -377,30 +373,43 @@ function marmol(cv, w, h, seed){
 { const c = document.createElement('canvas'); marmol(c, 900, 420, 21); document.documentElement.style.setProperty('--marmol', `url(${c.toDataURL('image/jpeg', 0.85)})`); }
 function pintarMesa(){ const c = $('#mesa'), b = c.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2); if (!b.width) return; marmol(c, Math.min(3600, b.width*dpr | 0), Math.min(1600, b.height*dpr | 0), 7); }
 
-/* ——— Humo rojo de la portada (canvas) ——— */
-function humo(){
-  const c = $('#humo'), x = c.getContext('2d'); let w, h, vivo = true;
+/* ——— Bruma del perfume (canvas): sale de la boquilla y crece al bajar ——— */
+// Dónde está la boquilla del frasco en la foto (0 a 1) y hacia dónde sale el rocío (grados)
+const BOQUILLA = { x: 0.463, y: 0.66, ang: -30 };
+function bruma(){
+  const c = $('#humo'), x = c.getContext('2d'), foto = $('#foto');
+  let w, h, k, vivo = true, meta = 0, e = 0, salen = 0;
   const sprite = document.createElement('canvas'); sprite.width = sprite.height = 128;
-  { const s = sprite.getContext('2d'), g = s.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(179,18,46,0.5)'); g.addColorStop(0.45,'rgba(140,10,35,0.2)'); g.addColorStop(1,'rgba(0,0,0,0)'); s.fillStyle = g; s.fillRect(0,0,128,128); }
-  const medir = () => { const dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
+  { const s = sprite.getContext('2d'), g = s.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(255,70,125,0.5)'); g.addColorStop(0.45,'rgba(200,25,70,0.2)'); g.addColorStop(1,'rgba(0,0,0,0)'); s.fillStyle = g; s.fillRect(0,0,128,128); }
+  const medir = () => { const dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; k = Math.min(w, h) / 900; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
   medir(); addEventListener('resize', medir);
-  const nueva = inicio => { const cx = celu() ? w*0.5 : w*0.7; return { x: cx + (Math.random() - 0.5)*w*(celu() ? 0.8 : 0.45), y: inicio ? h*0.25 + Math.random()*h*0.8 : h*0.95 + Math.random()*h*0.15, r: (celu() ? 90 : 130) + Math.random()*240, vx: (Math.random() - 0.5)*0.25, vy: -0.25 - Math.random()*0.45, a: inicio ? Math.random() : 0, va: 0.004 + Math.random()*0.004, fase: Math.random()*6 }; };
-  const parts = Array.from({ length: celu() ? 20 : 34 }, () => nueva(true));
+  // la foto va en "cover": calculamos dónde cae la boquilla en la pantalla
+  const boca = () => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
+    return { x: (w - iw*S) * fx + BOQUILLA.x*iw*S, y: (h - ih*S) / 2 + BOQUILLA.y*ih*S }; };
+  const tope = celu() ? 150 : 280, parts = [];
+  const soltar = () => { const b = boca(), abre = 0.3 + e*2.4, a = BOQUILLA.ang*Math.PI/180 + (Math.random() - 0.5)*abre, v = (1.6 + Math.random()*2.6) * (1 + e*4) * k * 1.4;
+    parts.push({ x: b.x, y: b.y, vx: Math.cos(a)*v, vy: Math.sin(a)*v, r: (6 + Math.random()*10)*k, vida: 1, baja: 1/(110 + Math.random()*120) }); };
   const paso = () => {
     if (vivo) {
-      x.clearRect(0, 0, w, h); x.globalCompositeOperation = 'lighter';
-      for (const p of parts) {
-        p.x += p.vx + Math.sin(p.y/160 + p.fase)*0.3; p.y += p.vy; p.r += 0.15; p.a = Math.min(1, p.a + p.va);
-        const vida = Math.max(0, Math.min(1, (p.y + p.r*0.3) / (h*0.85)));
-        x.globalAlpha = p.a * vida * 0.75;
-        x.drawImage(sprite, p.x - p.r, p.y - p.r, p.r*2, p.r*2);
-        if (vida <= 0) Object.assign(p, nueva(false));
-      }
+      e += (meta - e) * 0.08;
+      x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1; x.clearRect(0, 0, w, h);
+      // velo carmesí que se abre desde la boquilla hasta cubrir la pantalla
+      if (e > 0.01) { const b = boca(), R = Math.hypot(w, h) * (0.15 + e*1.4), g = x.createRadialGradient(b.x, b.y, 0, b.x, b.y, R);
+        g.addColorStop(0, `rgba(150,16,46,${0.75*e})`); g.addColorStop(0.55, `rgba(70,6,20,${0.7*e})`); g.addColorStop(1, 'rgba(10,6,7,0)');
+        x.fillStyle = g; x.fillRect(0, 0, w, h); }
+      salen += 0.6 + e*2.5;
+      while (salen >= 1) { salen--; if (parts.length < tope) soltar(); }
+      x.globalCompositeOperation = 'screen';
+      for (let i = parts.length - 1; i >= 0; i--) { const p = parts[i];
+        p.x += p.vx; p.y += p.vy; p.vx *= 0.985; p.vy = p.vy*0.985 - 0.03*k; p.r += (0.6 + e*4.5)*k; p.vida -= p.baja;
+        if (p.vida <= 0) { parts.splice(i, 1); continue; }
+        x.globalAlpha = Math.min(1, p.vida*1.6) * (0.22 - e*0.1);
+        x.drawImage(sprite, p.x - p.r, p.y - p.r, p.r*2, p.r*2); }
     }
     requestAnimationFrame(paso);
   };
   paso();
-  return v => { vivo = v; };
+  return { activa: v => { vivo = v; }, abrir: v => { meta = v; } };
 }
 
 /* ——— Tarjetas ——— */
@@ -519,8 +528,8 @@ function escena(F){
 
   const U = 0.42; // pantallas de scroll por cada unidad de la animación
   const tl = gsap.timeline({ defaults: { ease: 'power2.inOut' } });
-  tl.to({}, { duration: 1 / U });                                        // mientras la portada sube como cortina
-  tl.fromTo('#camara', { scale: .9 }, { scale: 1, duration: 1.4 }, 0.6);   // la cámara se acerca poco a poco
+  tl.to({}, { duration: 2.2 / U });                                      // mientras dura la primera escena (la chica y la bruma)
+  tl.fromTo('#camara', { scale: .9 }, { scale: 1, duration: 1.4 }, 2.2 / U - 1.6);   // la cámara se acerca poco a poco
   F.forEach((p, i) => {
     const el = frasco(p.id), otros = $$('.mov').filter(f => f !== el), card = $(`.tarjeta[data-i="${i}"]`), f = () => foco(p.id);
     tl.addLabel('p' + i)
@@ -548,15 +557,22 @@ function portada(){
     return `<em>${partir(n)}</em>`; }).join('');
   h1.innerHTML = partir(h1);
   if (quieto) return;
-  const controlHumo = humo();
+  const humo = bruma(), LARGO = 2.2; // pantallas de scroll que dura la primera escena
   gsap.from('#titulo .l', { opacity: 0, yPercent: 60, duration: 1, stagger: .045, ease: 'power3.out', delay: .2 });
-  gsap.from('#frasco-portada img', { opacity: 0, y: 70, scale: .94, filter: 'blur(14px)', duration: 2, ease: 'power2.out', delay: .4, clearProps: 'filter' });
+  gsap.from('#foto', { opacity: 0, scale: 1.08, duration: 2.2, ease: 'power2.out' });
   gsap.from('.portada .eyebrow, .portada p, .portada .pildora, .bajar', { opacity: 0, y: 16, duration: 1, stagger: .12, delay: 1.1, ease: 'power2.out' });
-  gsap.to('#portada', { yPercent: -100, ease: 'none', scrollTrigger: { start: 0, end: () => innerHeight, scrub: true, onUpdate: s => { controlHumo(s.progress < 0.99); $('#portada').style.visibility = s.progress >= 0.999 ? 'hidden' : ''; } } });
-  gsap.to('.portada-in', { yPercent: 22, opacity: .3, ease: 'none', scrollTrigger: { start: 0, end: () => innerHeight, scrub: true } });
+  // al bajar: la bruma crece, la foto se acerca, el texto se va y la escena se disuelve en el humo
+  const t = gsap.timeline({ defaults: { ease: 'none' } });
+  t.to({}, { duration: 1.5, onUpdate(){ humo.abrir(this.progress()); } }, 0)
+   .to('#foto', { scale: 1.14, duration: 1.5 }, 0)
+   .to('.portada-in', { opacity: 0, y: -50, duration: .7 }, 0)
+   .to('.bajar', { opacity: 0, duration: .2 }, 0)
+   .to('#portada', { opacity: 0, duration: .7 }, 1.5);
+  ScrollTrigger.create({ animation: t, start: 0, end: () => innerHeight * LARGO, scrub: true,
+    onUpdate: s => { humo.activa(s.progress < 0.999); $('#portada').style.visibility = s.progress >= 0.999 ? 'hidden' : ''; } });
 }
-addEventListener('scroll', () => $('#menu').classList.toggle('solido', scrollY > innerHeight * 0.85), { passive: true });
-$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 1.05, behavior: 'smooth' }); });
+addEventListener('scroll', () => $('#menu').classList.toggle('solido', scrollY > innerHeight * 2), { passive: true });
+$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 2.25, behavior: 'smooth' }); });
 $('#ir-arriba').addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 $$('a[href="#coleccion"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('#coleccion').scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' }); }));
 
