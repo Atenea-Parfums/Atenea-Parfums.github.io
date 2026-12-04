@@ -140,6 +140,31 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 </div></section>
 
 <style>
+.qr-band{background:var(--bg);text-align:center}
+.qr-band h2{font-size:clamp(30px,4vw,46px);margin-bottom:8px}
+.qr-band>.wrap>p{color:var(--soft);margin:0 auto 28px;max-width:440px}
+.qr{display:inline-flex;flex-direction:column;align-items:center;gap:14px;padding:22px 22px 18px;border-radius:999px 999px 18px 18px;background:radial-gradient(80% 60% at 50% 30%,#3b4329,#1c2116 70%);border:1px solid rgba(201,164,92,.5);color:var(--marmol);text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s;font:inherit}
+.qr:hover{transform:translateY(-4px);box-shadow:0 24px 40px -22px rgba(0,0,0,.6)}
+.qr:active{transform:scale(.98)}
+.qr-marco{position:relative;margin-top:44px;background:#ece6da;padding:14px;border-radius:14px;width:min(220px,62vw);aspect-ratio:1}
+.qr-marco img{width:100%;height:100%;display:block}
+.qr-marco span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;background:#1c2116;color:var(--oro);display:grid;place-items:center;font:20px Marcellus,serif;border:3px solid #ece6da}
+.qr b{font-weight:500;font-size:16px;color:var(--oro);min-height:44px;display:flex;align-items:center}
+.qr-baja{display:block;margin-top:16px;font-size:14px;color:var(--soft)}
+</style>
+<section class="band qr-band" id="qr"><div class="wrap">
+  <h2>Comparte la tienda</h2>
+  <p>Escanea el código con la cámara de tu celular, o tócalo para compartir el link con quien quieras.</p>
+  <button class="qr" id="qr-btn" type="button" aria-label="Compartir el link de Atenea Parfums">
+    <span class="qr-marco"><img src="img/qr-tienda.svg" alt="Código QR de atenea-parfums.github.io" width="220" height="220"><span aria-hidden="true">A</span></span>
+    <b id="qr-txt">Toca para compartir</b>
+  </button>
+  <a class="qr-baja" href="img/qr-tienda.svg" download="QR-Atenea-Parfums.svg">Descargar el QR para imprimir</a>
+</div></section>
+<script>{const b=document.getElementById('qr-btn'),t=document.getElementById('qr-txt'),url='https://atenea-parfums.github.io/';
+b.addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:'Atenea Parfums',text:'Mira los perfumes de Atenea Parfums:',url});return}await navigator.clipboard.writeText(url);t.textContent='Link copiado'}catch(e){if(e.name!=='AbortError')t.textContent=url}setTimeout(()=>t.textContent='Toca para compartir',2500)})}</script>
+
+<style>
 .pie{background:#11140c;color:#b3ad9e;font-size:15px}
 .pie .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:30px}
 .pie .logo{color:var(--marmol);font-size:22px;margin-bottom:12px}
