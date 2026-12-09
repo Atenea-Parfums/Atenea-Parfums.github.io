@@ -79,10 +79,10 @@ img{display:block}
 .obt i:first-child{top:0;transform-origin:top}.obt i:last-child{bottom:0;transform-origin:bottom}
 .tira{position:absolute;z-index:5;right:max(5vw,18px);bottom:max(54px,8vh);display:flex;gap:12px;pointer-events:none}
 .tira canvas{width:96px;height:auto;background:#111;border:4px solid #f4f1ec;border-bottom-width:16px;box-shadow:0 12px 30px rgba(0,0,0,.7);opacity:0}
-.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent 40%,rgba(8,8,8,.55) 78%,rgba(8,8,8,.8)),linear-gradient(0deg,rgba(8,8,8,.7),transparent 30%)}
+.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(200deg,rgba(8,8,8,.6) 8%,transparent 42%),linear-gradient(0deg,rgba(8,8,8,.7),transparent 30%)}
 .humo{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
-.portada-in{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:90px max(6vw,16px) 40px max(58vw,16px);max-width:none}
-.portada h1{font-size:clamp(56px,7.4vw,128px);font-weight:400}
+.portada-in{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;padding:max(120px,15vh) max(5vw,16px) 40px max(56vw,16px);max-width:none}
+.portada h1{font-size:clamp(48px,6vw,104px);font-weight:400}
 .portada h1 .pal{display:inline-block;white-space:nowrap}
 .portada h1 .l{display:inline-block}
 .portada p{max-width:360px;margin:22px 0 34px;font-size:16px}
@@ -94,7 +94,7 @@ img{display:block}
 @keyframes late{0%,100%{opacity:.6;transform:scale(.93)}50%{opacity:1;transform:scale(1.05)}}
 @media(max-width:760px){
   .portada::after{background:linear-gradient(0deg,rgba(8,8,8,.95) 8%,rgba(8,8,8,.6) 38%,transparent 62%)}
-  .portada{--fx:42%}
+  .portada{--fx:50%}
   .visor{inset:66px 12px 24px}.visor .dato{display:none}.visor .foco{left:50%;top:40%}
   .tira{flex-direction:column;right:22px;top:104px;bottom:auto;gap:8px}.tira canvas{width:52px;border-width:3px;border-bottom-width:9px}
   .portada-in{justify-content:flex-end;padding:78px 16px 76px}
@@ -108,17 +108,24 @@ img{display:block}
 .dest-titulo{position:absolute;z-index:6;left:max(6vw,16px);top:clamp(84px,13vh,130px);pointer-events:none}
 .dest-titulo h2{font-size:clamp(42px,6vw,88px)}
 .dest-titulo p{margin:10px 0 0;font-size:14px;max-width:300px}
-.camara{position:absolute;inset:0;transform-origin:50% 50%;will-change:transform}
-.mesa{position:absolute;left:-30%;bottom:-6%;height:48%;width:160%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%)}
-.anillo{position:absolute;left:50%;top:69%;width:min(90vw,1240px);height:21vh;translate:-50% -50%;pointer-events:none;animation:anillo 4s ease-in-out infinite}
-@keyframes anillo{50%{opacity:.7}}
-.anillo svg{width:100%;height:100%;overflow:visible}
-.anillo ellipse{fill:none}
-.frasco{position:absolute;translate:-50% -100%;height:var(--h,26vh);text-decoration:none}
-.mov{display:block;position:relative;height:100%;transform-origin:50% 100%;will-change:transform,filter}
-.frasco img.f{height:100%;width:auto;position:relative;z-index:2}
-.frasco img.r{position:absolute;left:0;top:100%;height:100%;width:auto;transform:scaleY(-1);opacity:.3;z-index:1;-webkit-mask-image:linear-gradient(0deg,#000 0%,transparent 42%);mask-image:linear-gradient(0deg,#000 0%,transparent 42%);pointer-events:none}
-.brillo{position:absolute;left:50%;top:55%;width:200%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,255,255,.16),rgba(255,255,255,.05) 55%,transparent);z-index:0;animation:late 4s ease-in-out infinite;pointer-events:none}
+.camara{position:absolute;inset:0;will-change:transform;transform-origin:50% 62%}
+/* la mesa: un disco de mármol que gira, aplastado para verse en perspectiva */
+.plano{position:absolute;left:50%;top:62%;width:min(86vw,980px);aspect-ratio:1;translate:-50% -50%;transform:scaleY(.34)}
+.disco{position:absolute;inset:0;border-radius:50%;overflow:hidden;will-change:transform;box-shadow:0 0 0 1px rgba(201,164,92,.18),0 60px 120px rgba(0,0,0,.85)}
+.disco canvas{width:100%;height:100%;display:block}
+.anillo{position:absolute;inset:-2.5%;border-radius:50%;border:2px solid rgba(227,201,141,.6);box-shadow:0 0 18px rgba(201,164,92,.35),inset 0 0 18px rgba(201,164,92,.2);pointer-events:none}
+.anillo::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 200deg,transparent 0 30%,rgba(8,8,8,.9) 42%,transparent 55%)}
+.frasco{position:absolute;left:0;top:0;will-change:transform,filter;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.frasco img{display:block;height:var(--alto,280px);width:auto;max-width:none;position:relative;z-index:1}
+.frasco .ref{position:absolute;left:0;top:100%;transform:scaleY(-1);opacity:.3;-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 55%);mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 55%);filter:blur(1px);pointer-events:none}
+.frasco::before{content:"";position:absolute;left:50%;top:55%;width:190%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.14),rgba(201,164,92,.06) 55%,transparent);z-index:0;animation:respira 4s ease-in-out infinite;animation-delay:var(--d,0s);pointer-events:none}
+@keyframes respira{50%{opacity:.45;scale:.88}}
+.explorar{position:absolute;left:max(6vw,16px);bottom:max(5vh,22px);z-index:9;display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.explorar button{width:44px;height:44px;border-radius:99px;border:1px solid var(--borde);color:var(--blanco);font-size:18px}
+.explorar button:hover{border-color:var(--oro)}
+.puntos{position:absolute;right:max(6vw,16px);bottom:max(5vh,22px);z-index:9;display:flex;gap:8px}
+.puntos i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.25);transition:width .3s,background .3s}
+.puntos i.on{width:22px;background:var(--oro)}
 .t-pos{position:absolute;z-index:8;right:max(6vw,16px);top:50%;translate:0 -50%;width:min(410px,40vw);pointer-events:none}
 .t-pos .tarjeta{pointer-events:auto}
 .tarjeta{position:relative;padding:28px 28px 24px;border-radius:18px;background:var(--vidrio);border:1px solid var(--borde);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.04);opacity:0;visibility:hidden}
@@ -141,8 +148,8 @@ img{display:block}
 .t-acciones .pildora{flex:1;min-width:140px;padding:0 16px;font-size:11.5px;letter-spacing:.12em}
 @media(max-width:760px){
   .dest-titulo{top:74px}.dest-titulo p{display:none}
-  .anillo{top:60%;height:11vh}
-  .mesa{height:52%}
+  .plano{top:44%;width:118vw}.camara{transform-origin:50% 44%}
+  .explorar{display:none}.puntos{top:84px;bottom:auto;right:16px}
   .t-pos{left:12px;right:12px;width:auto;top:auto;bottom:max(12px,env(safe-area-inset-bottom));translate:none}
   .tarjeta{padding:16px 16px 14px;max-height:50svh;overflow:auto}
   .tarjeta h3{font-size:30px;margin:8px 0 4px}
@@ -156,7 +163,7 @@ img{display:block}
 .lista-dest{display:none}
 .quieto .portada{position:relative;height:100svh}
 .quieto .destacados{height:auto;overflow:visible;padding:110px max(5vw,16px) 40px}
-.quieto .camara,.quieto .humo,.quieto #tarjetas,.quieto .flash,.quieto .obt,.quieto .tira{display:none}
+.quieto .camara,.quieto .explorar,.quieto .puntos,.quieto .humo,.quieto #tarjetas,.quieto .flash,.quieto .obt,.quieto .tira{display:none}
 .quieto .dest-titulo{position:static;margin-bottom:30px}
 .quieto .lista-dest{display:grid;gap:30px;max-width:900px;margin:0 auto}
 .lista-dest .item{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:center}
@@ -273,7 +280,7 @@ img{display:block}
 
 <section class="portada" id="portada">
   <div class="encuadre" id="encuadre">
-    <img class="foto" id="foto" src="img/portada-chica.webp" alt="Sesión de fotos en blanco y negro: una mujer se perfuma el cuello" fetchpriority="high">
+    <img class="foto" id="foto" src="img/portada-chica.webp" alt="Sesión de fotos en blanco y negro: una mujer se rocía perfume en el cuello" fetchpriority="high">
     <canvas class="humo" id="humo" aria-hidden="true"></canvas>
   </div>
   <div class="visor" aria-hidden="true">
@@ -299,15 +306,12 @@ img{display:block}
 <section class="destacados" id="destacados" aria-label="Los 5 destacados">
   <div class="dest-titulo"><h2>Los <em>destacados.</em></h2><p>Cinco fragancias para empezar. Sigue bajando para conocer cada una.</p></div>
   <div class="camara" id="camara">
-    <canvas class="mesa" id="mesa" aria-hidden="true"></canvas>
-    <div class="anillo" aria-hidden="true"><svg viewBox="0 0 1000 200" preserveAspectRatio="none">
-      <defs><filter id="neon" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>
-      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#c9a45c" stroke-width="6" opacity=".35" filter="url(#neon)"/>
-      <ellipse cx="500" cy="100" rx="488" ry="86" stroke="#e3c98d" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
-    </svg></div>
+    <div class="plano" aria-hidden="true"><div class="disco" id="disco"><canvas id="mesa" width="1024" height="1024"></canvas></div><div class="anillo"></div></div>
     <div id="frascos"></div>
   </div>
   <div id="tarjetas"></div>
+  <div class="explorar"><button id="ant" aria-label="Perfume anterior">←</button><span>Explorar</span><button id="sig" aria-label="Perfume siguiente">→</button></div>
+  <div class="puntos" id="puntos" aria-hidden="true"></div>
   <div class="lista-dest" id="lista-dest"></div>
 </section>
 
@@ -401,21 +405,26 @@ function marmol(cv, w, h, seed){
   x.fillStyle = luz; x.fillRect(0, 0, w, h);
 }
 { const c = document.createElement('canvas'); marmol(c, 900, 420, 21); document.documentElement.style.setProperty('--marmol', `url(${c.toDataURL('image/jpeg', 0.85)})`); }
-function pintarMesa(){ const c = $('#mesa'), b = c.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2); if (!b.width) return; marmol(c, Math.min(3600, b.width*dpr | 0), Math.min(1600, b.height*dpr | 0), 7); }
+function pintarMesa(){ const c = $('#mesa'); if (!c.dataset.listo) { marmol(c, 1024, 1024, 7); c.dataset.listo = 1; } }
 
 /* ——— Bruma del perfume (canvas): sale del frasco hacia su cuello ——— */
 // Dónde está la boquilla del frasco en la foto (0 a 1), hacia dónde sale el rocío (grados) y dónde cae (su cuello)
-const BOQUILLA = { x: 0.463, y: 0.66, ang: -104, cuello: { x: 0.44, y: 0.47 } };
+const BOQUILLA = { x: 0.672, y: 0.562, ang: -164, cuello: { x: 0.44, y: 0.44 } };
 function bruma(){
   const c = $('#humo'), x = c.getContext('2d'), foto = $('#foto');
   let w, h, k, dpr = 1, vivo = true, roc = 0, meta = 0, e = 0, salen = 0;
   const sprite = document.createElement('canvas'); sprite.width = sprite.height = 128;
   { const s = sprite.getContext('2d'), g = s.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(235,235,235,0.3)'); g.addColorStop(0.5,'rgba(190,190,190,0.1)'); g.addColorStop(1,'rgba(0,0,0,0)'); s.fillStyle = g; s.fillRect(0,0,128,128); }
-  const medir = () => { dpr = Math.min(devicePixelRatio || 1, 1.5); w = c.clientWidth; h = c.clientHeight; k = Math.min(w, h) / 900; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0); };
-  medir(); addEventListener('resize', medir);
   // la foto va en "cover": así pasamos de un punto de la foto a la pantalla
-  const cubre = () => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = celu() ? 0.42 : 0.5;
+  const cubre = () => { const iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9, S = Math.max(w/iw, h/ih), fx = 0.5;
     return { S, ox: (w - iw*S) * fx, oy: (h - ih*S) / 2 }; };
+  let fw = 1, fh = 1;
+  const medir = () => { dpr = Math.min(devicePixelRatio || 1, 1.5); w = innerWidth; h = innerHeight; k = Math.min(w, h) / 900;
+    const { S, ox, oy } = cubre(); fw = (foto.naturalWidth || 16) * S; fh = (foto.naturalHeight || 9) * S;
+    const caja = `inset:auto;left:${ox}px;top:${oy}px;width:${fw}px;height:${fh}px`;
+    foto.style.cssText = caja + ';object-fit:fill'; c.style.cssText = caja;
+    c.width = fw*dpr | 0; c.height = fh*dpr | 0; x.setTransform(dpr,0,0,dpr,-ox*dpr,-oy*dpr); };   // dibujamos en coordenadas de pantalla
+  medir(); addEventListener('resize', medir); if (!foto.complete) foto.addEventListener('load', medir);
   const punto = (px, py) => { const { S, ox, oy } = cubre(), iw = foto.naturalWidth || 16, ih = foto.naturalHeight || 9; return { x: ox + px*iw*S, y: oy + py*ih*S, S }; };
   const boca = () => punto(BOQUILLA.x, BOQUILLA.y), cuello = () => punto(BOQUILLA.cuello.x, BOQUILLA.cuello.y);
   const tope = celu() ? 150 : 280, parts = [];
@@ -424,11 +433,11 @@ function bruma(){
   const paso = () => {
     if (vivo) {
       e += (meta - e) * 0.08;
-      x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1; x.clearRect(0, 0, w, h);
+      x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1; x.save(); x.setTransform(1,0,0,1,0,0); x.clearRect(0, 0, c.width, c.height); x.restore();
       // velo de humo que crece desde su cuello hasta cubrir la pantalla
       if (e > 0.01) { const b = cuello(), R = Math.hypot(w, h) * (0.15 + e*1.4), g = x.createRadialGradient(b.x, b.y, 0, b.x, b.y, R);
         g.addColorStop(0, `rgba(60,60,60,${0.5*e})`); g.addColorStop(0.5, `rgba(22,22,22,${0.75*e})`); g.addColorStop(1, `rgba(8,8,8,${0.3*e})`);
-        x.fillStyle = g; x.fillRect(0, 0, w, h); }
+        const { ox, oy } = cubre(); x.fillStyle = g; x.fillRect(ox, oy, fw, fh); }
       salen += roc*3.5 + e*1.2;
       while (salen >= 1) { salen--; if (parts.length < tope) soltar(); }
       x.globalCompositeOperation = 'screen';
@@ -534,51 +543,61 @@ document.addEventListener('click', e => {
 $('#qr-btn').addEventListener('click', async () => { const url = location.origin + location.pathname; try { if (navigator.share) { await navigator.share({ title: 'Atenea Parfums', text: 'Mira los perfumes de Atenea Parfums:', url }); return; } await navigator.clipboard.writeText(url); aviso('Link copiado'); } catch (e) { if (e.name !== 'AbortError') aviso(url); } });
 if (WSP) $('#num').textContent = '+' + WSP.slice(0, 2) + ' ' + WSP.slice(2).replace(/(\d{3})(?=\d)/g, '$1 ');
 
-/* ——— Escena de los destacados ——— */
-// Lugar de cada frasco al inicio, en profundidad: [x %, base %, tamaño]. Al final quedan en fila.
-const INICIO = { 'solo-elixir':[15,62,.72], 'temptation-mystic':[31,67,.86], 'ccori-rubi':[50,73,1.05], 'gaia-elixir':[69,67,.9], 'indomito':[85,62,.72] };
-const FILA_X = [16, 33, 50, 67, 84];
+/* ——— Escena de los destacados: la mesa giratoria ———
+   Los frascos están en el borde de una mesa redonda de mármol. Al bajar, la mesa gira como un tocadiscos:
+   el frasco que llega al frente crece, se enfoca y entra su ficha. Los de atrás quedan chicos, oscuros y borrosos. */
 function escena(F){
-  F.forEach((p, i) => { if (!INICIO[p.id]) INICIO[p.id] = [FILA_X[i], 64 + (i % 2) * 5, .85]; });
-  const orden = [...F].sort((a, b) => INICIO[a.id][0] - INICIO[b.id][0]);
-  $('#frascos').innerHTML = orden.map((p, k) => `<a class="frasco" href="#p-${p.id}" data-id="${p.id}" style="left:${FILA_X[k]}%;top:70%" aria-label="${esc(p.nombre)}"><span class="mov"><span class="brillo"></span><img class="f" src="${esc(p.foto)}" alt="${esc(p.nombre)}"><img class="r" src="${esc(p.foto)}" alt=""></span></a>`).join('');
+  const N = F.length, PASO = Math.PI * 2 / N;
+  $('#frascos').innerHTML = F.map((p, i) => `<div class="frasco" data-i="${i}" style="--d:${(i * .7).toFixed(1)}s"><img src="${esc(p.foto)}" alt="${esc(p.nombre)}"><img class="ref" src="${esc(p.foto)}" alt=""></div>`).join('');
   $('#tarjetas').innerHTML = F.map((p, i) => `<div class="t-pos">${tarjetaDest(p, i)}</div>`).join('');
-  $('#fila').innerHTML = orden.map(p => `<a href="#p-${p.id}" aria-label="${esc(p.nombre)}"><img class="f" src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy"><img class="r" src="${esc(p.foto)}" alt="" loading="lazy"></a>`).join('');
+  $('#puntos').innerHTML = F.map(() => '<i></i>').join('');
+  $('#fila').innerHTML = F.map(p => `<a href="#p-${p.id}" aria-label="${esc(p.nombre)}"><img class="f" src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy"><img class="r" src="${esc(p.foto)}" alt="" loading="lazy"></a>`).join('');
   if (quieto) { $('#lista-dest').innerHTML = F.map((p, i) => `<div class="item"><img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">${tarjetaDest(p, i)}</div>`).join(''); return; }
 
-  const H0 = () => innerHeight * (celu() ? 0.17 : 0.27);   // alto de un frasco en la fila final
-  const frasco = id => $(`.frasco[data-id="${id}"] .mov`);
-  const altos = () => $$('.frasco').forEach(el => el.style.setProperty('--h', H0() + 'px'));
-  altos(); ScrollTrigger.addEventListener('refreshInit', altos);
-  orden.forEach((p, k) => { const [x, b, s] = INICIO[p.id];
-    gsap.set(frasco(p.id), { x: () => (x - FILA_X[k]) / 100 * innerWidth, y: () => (b - 70) / 100 * innerHeight, scale: s, filter: 'blur(0px) brightness(1)' }); });
-  // la cámara lleva el centro del frasco al punto que queremos en pantalla
-  const foco = id => { const [x, b, s] = INICIO[id], W = innerWidth, H = innerHeight, alto = H0() * s;
-    const px = W * x / 100, py = H * b / 100 - alto * 0.5, S = (celu() ? 0.34 : 0.56) * H / alto;
-    const tx = (celu() ? 0.5 : 0.34) * W, ty = (celu() ? 0.29 : 0.53) * H;
-    return { x: tx - W/2 - (px - W/2) * S, y: ty - H/2 - (py - H/2) * S, scale: S }; };
+  const FR = $$('.frasco'), CARDS = $$('#tarjetas .tarjeta'), PUNTOS = $$('#puntos i'), estado = { giro: 0 };
+  const medidas = () => { const W = innerWidth, H = innerHeight, movil = celu(), ancho = movil ? W * 1.18 : Math.min(W * .86, 980);
+    return { rx: ancho / 2 * .78, ry: ancho / 2 * .34 * .78, cx: W / 2, cy: H * (movil ? .44 : .62), alto: Math.min(H * (movil ? .24 : .34), 300), movil }; };
+  let M = medidas(); addEventListener('resize', () => { M = medidas(); });
+  let antes = -1;
+  const pintar = () => {
+    const r = $('#destacados').getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;   // fuera de pantalla: no dibuja
+    const g = estado.giro, cerca = Math.round(g), foco = Math.max(0, 1 - Math.abs(g - cerca) * 3), delante = ((cerca % N) + N) % N;
+    $('#disco').style.transform = `rotate(${-g * PASO * 180 / Math.PI}deg)`;   // la mesa gira con sus vetas
+    FR.forEach((el, i) => {
+      const th = (i - g) * PASO, x = Math.sin(th) * M.rx, y = Math.cos(th) * M.ry, prof = (Math.cos(th) + 1) / 2, sc = .45 + prof * .6;
+      el.style.setProperty('--alto', M.alto + 'px');
+      const w = el.offsetWidth || M.alto * .5;
+      el.style.transformOrigin = '50% 100%';                     // crece desde la base: no flota sobre la mesa
+      el.style.transform = `translate(${M.cx + x - w / 2}px, ${M.cy + y - M.alto}px) scale(${sc})`;
+      el.style.zIndex = Math.round(prof * 100);
+      const es = i === delante, blur = es ? 0 : (1 - prof) * 4 + foco * 4, luz = .35 + prof * .65 - (es ? 0 : foco * .25);
+      el.style.filter = `blur(${blur.toFixed(2)}px) brightness(${luz.toFixed(2)})`;
+    });
+    // la cámara se acerca al frasco del frente cuando la mesa se detiene
+    const z = 1 + foco * (M.movil ? .22 : .28);
+    $('#camara').style.transform = `translate(${M.movil ? 0 : -foco * innerWidth * .12}px, ${-foco * M.ry * .55}px) scale(${z})`;
+    // ficha del frasco del frente
+    if (delante !== antes) { CARDS.forEach((c, k) => { if (k !== delante) { c.style.opacity = 0; c.style.visibility = 'hidden'; } }); PUNTOS.forEach((d, k) => d.classList.toggle('on', k === delante)); antes = delante; }
+    const c = CARDS[delante];
+    c.style.opacity = foco; c.style.visibility = foco > .02 ? 'visible' : 'hidden'; c.style.pointerEvents = foco > .6 ? 'auto' : 'none';
+    c.style.transform = M.movil ? `translateY(${(1 - foco) * 30}px)` : `translateX(${(1 - foco) * 60}px)`;
+  };
+  gsap.ticker.add(pintar);
 
-  const U = 0.42; // pantallas de scroll por cada unidad de la animación
-  const tl = gsap.timeline({ defaults: { ease: 'power2.inOut' } });
-  tl.to({}, { duration: 3 / U });                                        // mientras dura la primera escena (la sesión de fotos)
-  tl.fromTo('#camara', { scale: .9 }, { scale: 1, duration: 1.4 }, 3 / U - 1.6);   // la cámara se acerca poco a poco
-  F.forEach((p, i) => {
-    const el = frasco(p.id), otros = $$('.mov').filter(f => f !== el), card = $(`.tarjeta[data-i="${i}"]`), f = () => foco(p.id);
-    tl.addLabel('p' + i)
-      .to('#camara', { x: () => f().x, y: () => f().y, scale: () => f().scale, duration: 1.1 }, 'p' + i)
-      .to(otros, { filter: 'blur(6px) brightness(0.4)', duration: 1.1 }, 'p' + i)
-      .to(el, { filter: 'blur(0px) brightness(1)', duration: 1.1 }, 'p' + i)
-      .to('.dest-titulo', { autoAlpha: 0, duration: .5 }, 'p' + i)
-      .fromTo(card, { autoAlpha: 0, x: () => celu() ? 0 : innerWidth * 0.18, y: () => celu() ? 60 : 0 }, { autoAlpha: 1, x: 0, y: 0, duration: .6, ease: 'power3.out' }, '-=0.45')
-      .to({}, { duration: .7 })
-      .to(card, { autoAlpha: 0, x: () => celu() ? 0 : -40, y: () => celu() ? 40 : 0, duration: .45, ease: 'power2.in' })
-      .to('#camara', { x: 0, y: 0, scale: 1, duration: .8 }, '-=0.1')
-      .to($$('.mov'), { filter: 'blur(0px) brightness(1)', duration: .8 }, '<');
-  });
-  tl.to('.dest-titulo', { autoAlpha: 1, duration: .6 }, '<');
-  tl.to($$('.mov'), { x: 0, y: 0, scale: 1, duration: 1.2, stagger: .06, ease: 'power3.inOut' });
-  tl.to({}, { duration: .5 });
-  ScrollTrigger.create({ animation: tl, trigger: '#destacados', start: 'top top', end: () => '+=' + tl.duration() * U * innerHeight, pin: true, scrub: 1, invalidateOnRefresh: true });
+  // el scroll: primero pasa la sesión de fotos (3 pantallas) y luego la mesa gira una pantalla por perfume
+  const ANTES = 3, FIN = .6, TOTAL = ANTES + (N - 1) + FIN;
+  const tl = gsap.timeline({ defaults: { ease: 'none' } });
+  tl.to({}, { duration: ANTES }).to(estado, { giro: N - 1, duration: N - 1 }).to({}, { duration: FIN });
+  const st = ScrollTrigger.create({ animation: tl, trigger: '#destacados', start: 'top top', end: () => '+=' + innerHeight * TOTAL, pin: true, scrub: 1, invalidateOnRefresh: true,
+    snap: { snapTo: v => { const t = v * TOTAL; if (t < ANTES - .35 || t > ANTES + N - 1 + .1) return v; return (ANTES + Math.round(Math.max(0, t - ANTES))) / TOTAL; },
+            duration: { min: .3, max: .8 }, delay: .1, ease: 'power2.inOut', inertia: false, directional: false } });
+  // flechas, teclado y clic en un frasco: llevan el scroll a ese perfume
+  const ir = i => { i = Math.min(N - 1, Math.max(0, i)); scrollTo({ top: st.start + innerHeight * (ANTES + i), behavior: 'smooth' }); };
+  $('#ant').addEventListener('click', () => ir(Math.round(estado.giro) - 1));
+  $('#sig').addEventListener('click', () => ir(Math.round(estado.giro) + 1));
+  FR.forEach((el, i) => el.addEventListener('click', () => ir(i)));
+  addEventListener('keydown', e => { const t = (scrollY - st.start) / innerHeight; if (t < ANTES - .2 || t > ANTES + N) return;
+    if (e.key === 'ArrowRight') ir(Math.round(estado.giro) + 1); if (e.key === 'ArrowLeft') ir(Math.round(estado.giro) - 1); });
 }
 
 /* ——— Portada: entrada, cortina y menú ——— */
@@ -601,7 +620,7 @@ function portada(){
   // encuadres de la cámara: un punto de la foto (0 a 1), zoom y dónde queda en pantalla [PC, celular]
   const toma = (px, py, z, tx, ty) => () => { const W = innerWidth, H = innerHeight, p = humo.punto(px, py), X = (celu() ? tx[1] : tx[0]) * W, Y = (celu() ? ty[1] : ty[0]) * H;
     return { x: X - (W/2 + (p.x - W/2)*z), y: Y - (H/2 + (p.y - H/2)*z), scale: z }; };
-  const CARA = toma(0.44, 0.22, 1.75, [0.36, 0.5], [0.45, 0.36]), FRASCO = toma(0.45, 0.56, 1.5, [0.38, 0.5], [0.5, 0.44]), TODO = toma(0.5, 0.5, 1.06, [0.5, 0.5], [0.5, 0.5]);
+  const CARA = toma(0.40, 0.2, 1.7, [0.42, 0.5], [0.42, 0.36]), FP = toma(0.56, 0.5, 1.45, [0.5, 0.5], [0.5, 0.46]), FC = toma(0.6, 0.57, 1.3, [0.5, 0.56], [0.5, 0.5]), FRASCO = () => (celu() ? FC : FP)(), TODO = toma(0.5, 0.5, 1.06, [0.5, 0.5], [0.5, 0.5]);
   const LARGO = 3, DISPAROS = [0.62, 1.4, 2.2], st = { roc: 0, exp: 0 };
   const tl = gsap.timeline({ defaults: { ease: 'none' }, onUpdate: () => humo.poner(st.roc, st.exp) });
   const mover = (t, f, d) => tl.to(enc, { x: () => f().x, y: () => f().y, scale: () => f().scale, duration: d, ease: 'power2.inOut' }, t);
@@ -633,7 +652,7 @@ function portada(){
     cv.width = 200; cv.height = Math.round(200 * H / W); const c = cv.getContext('2d');
     c.fillStyle = '#111'; c.fillRect(0, 0, cv.width, cv.height);
     try { c.drawImage(foto, (Lx - ox)/S, (Ly - oy)/S, Lw/S, Lh/S, 0, 0, cv.width, cv.height);
-          c.globalCompositeOperation = 'screen'; c.drawImage(humo.lienzo, Lx*d, Ly*d, Lw*d, Lh*d, 0, 0, cv.width, cv.height); } catch (err) {}
+          c.globalCompositeOperation = 'screen'; c.drawImage(humo.lienzo, (Lx - ox)*d, (Ly - oy)*d, Lw*d, Lh*d, 0, 0, cv.width, cv.height); } catch (err) {}
     gsap.fromTo(cv, { opacity: 0, y: -40, rotation: (i - 1) * 4 }, { opacity: 1, y: 0, rotation: (i - 1) * 3, duration: .7, ease: 'power3.out' }); };
   ScrollTrigger.create({ animation: tl, start: 0, end: () => innerHeight * LARGO, scrub: true,
     onUpdate: s => {
@@ -644,7 +663,7 @@ function portada(){
       humo.activa(s.progress < 0.999); $('#portada').style.visibility = s.progress >= 0.999 ? 'hidden' : ''; } });
 }
 addEventListener('scroll', () => $('#menu').classList.toggle('solido', scrollY > innerHeight * 2.8), { passive: true });
-$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 3.05, behavior: 'smooth' }); });
+$('#ir-dest').addEventListener('click', e => { if (quieto) return; e.preventDefault(); scrollTo({ top: innerHeight * 3, behavior: 'smooth' }); });
 $('#ir-arriba').addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 $$('a[href="#coleccion"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('#coleccion').scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' }); }));
 
@@ -657,8 +676,7 @@ fetch('productos.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.statu
   const F = DESTACADOS.map(prod).filter(Boolean);
   pintarMesa(); escena(F); pintarGrilla(); panel();
   if (!quieto) {
-    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(pintarMesa, 250); });
-    ScrollTrigger.refresh();
+        ScrollTrigger.refresh();
     if (location.hash === '#coleccion') $('#coleccion').scrollIntoView();
   }
 }).catch(err => {
